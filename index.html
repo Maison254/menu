@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maison · Café Pâtisserie Bistro</title>
+<link rel="icon" href="logo.png"><meta name="theme-color" content="#2b4278">
+<meta property="og:title" content="Maison · Café Pâtisserie Bistro">
+<meta name="claude:search" content="Front page for a café, pâtisserie and bistro: swipe through soft-focus photos of the dining room, open the menu, or see where to find us and how to get in touch.">
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;height:100%}body{font:15px/1.5 "DM Sans",sans-serif;background:#16213f;color:#fbf1e0}
+#home{position:relative;height:100%;overflow:hidden}
+#track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.s{flex:0 0 100%;min-width:0;height:100%;overflow:hidden;scroll-snap-align:start}
+.s img{width:100%;height:100%;object-fit:cover;filter:blur(3px);transform:scale(1.04);transition:filter .5s,transform .5s}
+.clear .s img{filter:none;transform:none}
+.shade{position:absolute;inset:0;background:linear-gradient(#0d152b59,#0d152b40 40%,#0d152bbf);pointer-events:none;transition:opacity .5s}
+.clear .shade{opacity:.25}
+.over{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;pointer-events:none;text-shadow:0 1px 12px #0009;transition:opacity .4s}
+.clear .over{opacity:0;visibility:hidden}
+.over img{width:104px;height:104px;border-radius:50%;box-shadow:0 4px 24px #0006}
+h1{font:400 46px/1.1 Cardo,serif;letter-spacing:.14em;margin:14px 0 4px;text-transform:uppercase}
+.k{font-size:11px;letter-spacing:.28em;text-transform:uppercase;margin:0}
+.lead{font:italic 17px Cardo,serif;margin:10px 0 24px}
+.btn{pointer-events:auto;display:block;width:220px;margin:5px 0;padding:12px;border-radius:99px;border:1px solid #e3c68d;color:#fbf1e0;text-decoration:none;font-weight:500;background:#16213f66;text-shadow:none}
+.btn.main{background:#fbf1e0;color:#2b4278;border-color:#fbf1e0}
+.ctl{position:absolute;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:0;right:0;display:flex;justify-content:center;align-items:center;gap:8px}
+button{font:13px "DM Sans",sans-serif;cursor:pointer;color:inherit;background:#16213f80;border:1px solid #fbf1e066;border-radius:99px;padding:6px 12px}
+.dot{width:8px;height:8px;padding:0}.dot[aria-current=true]{background:#e3c68d;border-color:#e3c68d}
+#find{min-height:100%;background:#fbf1e0;color:#2b4278;padding:18px 18px 40px}
+.col{max-width:520px;margin:auto;text-align:center}
+.col .logo{width:64px;height:64px;border-radius:50%}
+h2{font:400 28px Cardo,serif;margin:8px 0 2px}
+.card{background:#fffaf0;border:1px solid #be9b5f;border-radius:16px;padding:14px 16px;margin:12px 0}
+h3{font:500 11px "DM Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#7a5b20;margin:0 0 6px}
+.card p{margin:2px 0}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.tabs a,.tabs span{display:inline-block;border:1px solid #be9b5f;border-radius:99px;padding:8px 14px;text-decoration:none;color:#2b4278;font-size:14px}
+.tabs span{opacity:.55;border-style:dashed}
+.back{display:inline-block;margin-top:8px;color:#2b4278}
+.status{margin:14px 0 0;font-size:12px;letter-spacing:.08em;display:flex;align-items:center;gap:7px}
+.status i{width:8px;height:8px;border-radius:50%;background:#e3c68d}.status.on i{background:#8fd19e}
+.more{pointer-events:auto;margin-top:10px;font-size:13px;color:#fbf1e0;text-underline-offset:4px}
+.over>*{animation:rise .7s ease both}.over>:nth-child(n+3){animation-delay:.12s}.over>:nth-child(n+6){animation-delay:.24s}
+@keyframes rise{from{transform:translateY(10px)}to{transform:none}}
+@media (max-height:600px){.over img{width:72px;height:72px}h1{font-size:34px}.lead{margin:6px 0 12px}}
+@media (prefers-reduced-motion:reduce){.over>*{animation:none}}
+</style></head><body>
+<main id="home"><div id="track" aria-label="Photos of Maison, swipe to see more"><div class="s"><img src="space-1.jpg" alt="Blue velvet booths and marble tables"></div><div class="s"><img src="space-2.jpg" alt="Arched bookshelves and flowers"></div><div class="s"><img src="space-3.jpg" alt="Library corner under a blue lamp"></div><div class="s"><img src="space-4.jpg" alt="Striped bench by the window"></div></div><div class="shade"></div>
+<div class="over"><img src="logo.png" alt=""><h1>Maison</h1><p class="k">Café · Pâtisserie · Bistro</p><p class="lead">Bienvenue, take your time.</p>
+<a class="btn main" href="menu.html">Explore the menu</a><a class="btn" href="#find">Find us</a><a class="more" id="reserve" target="_blank" rel="noopener">Reserve a table</a><p class="status" id="status" hidden></p></div>
+<div class="ctl"><span id="dots"></span><button id="see" type="button" aria-pressed="false">See the space</button></div></main>
+<section id="find" hidden><div class="col"><img class="logo" src="logo.png" alt="Maison"><h2>Where to find us</h2>
+<div class="card"><h3>Address</h3><p>The Convex, Riverside Lane<br>Ground Floor</p><p class="tabs" style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Convex+Riverside+Lane+Nairobi" target="_blank" rel="noopener">Open in Google Maps</a></p></div>
+<div class="card"><h3>Opening hours</h3><div id="hours"></div></div>
+<div class="card"><h3>Reservations</h3><div class="tabs" id="book"></div></div>
+<div class="card"><h3>Get in touch</h3><div class="tabs" id="touch"></div><p style="margin-top:8px">0710 270 703</p></div>
+<div class="card"><h3>Follow us</h3><div class="tabs" id="social"></div></div>
+<a class="back" href="#home">← Back</a></div></section>
+<script>
+/* Fill these in; empty ones show as "soon" */
+const INFO={hours:['Every day','8:00 am – 10:00 pm'],whatsapp:'254710270703',phone:'0710270703',booking:'https://claude.ai/artifact/2CSBAVuM4FfHtyUs73e72f',instagram:'https://www.instagram.com/maison_du_cafe.ke',tiktok:'https://www.tiktok.com/@maison_du_cafe.ke'};
+const id=x=>document.getElementById(x);
+function tab(box,label,url,text){const e=document.createElement(url?'a':'span');e.textContent=url?(text||label):label+' · soon';if(url){e.href=url;e.target='_blank';e.rel='noopener'}id(box).append(e)}
+const wa=INFO.whatsapp.replace(/\D/g,'');
+tab('book','Reserve a table',INFO.booking||(wa&&'https://wa.me/'+wa+'?text='+encodeURIComponent('Bonjour Maison, I would like to reserve a table for ')));
+tab('touch','WhatsApp',wa&&'https://wa.me/'+wa);
+tab('touch','Call',INFO.phone&&'tel:'+INFO.phone);
+tab('social','Instagram',INFO.instagram);tab('social','TikTok',INFO.tiktok);
+for(const h of INFO.hours.length?INFO.hours:['Coming soon']){const p=document.createElement('p');p.textContent=h;id('hours').append(p)}
+id('reserve').href=INFO.booking;
+function status(){try{const h=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Nairobi',hour:'2-digit',hourCycle:'h23'}).format(new Date()),open=+h>=8&&+h<22,s=id('status');s.hidden=false;s.className='status'+(open?' on':'');s.textContent='';s.append(document.createElement('i'),open?'Open now · until 10:00 pm':'Closed · opens 8:00 am')}catch(e){}}
+status();setInterval(status,60000);
+const t=id('track'),n=t.children.length;
+const go=i=>t.scrollTo({left:i*t.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+const at=()=>Math.round(t.scrollLeft/(t.clientWidth||1));
+for(let i=0;i<n;i++){const b=document.createElement('button');b.type='button';b.className='dot';b.setAttribute('aria-label','Photo '+(i+1));b.onclick=()=>go(i);id('dots').append(b,' ')}
+const mark=()=>[...id('dots').querySelectorAll('button')].forEach((b,i)=>b.setAttribute('aria-current',i===at()));
+t.addEventListener('scroll',mark,{passive:true});mark();
+id('see').onclick=e=>{const on=id('home').classList.toggle('clear');e.target.textContent=on?'Back to welcome':'See the space';e.target.setAttribute('aria-pressed',on)};
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')go((at()+1)%n);if(e.key==='ArrowLeft')go((at()+n-1)%n)});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const auto=setInterval(()=>{if(!id('home').hidden&&!document.hidden)go((at()+1)%n)},6000);['pointerdown','wheel','keydown'].forEach(e=>addEventListener(e,()=>clearInterval(auto),{once:true}))}
+function route(){const f=location.hash==='#find';id('find').hidden=!f;id('home').hidden=f;scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+</script></body></html>

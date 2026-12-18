@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maison menu</title>
+<link rel="icon" href="logo.png"><meta name="theme-color" content="#2b4278">
+<meta name="claude:search" content="Digital café and bistro menu with breakfast, lunch and dinner, and drinks. Guests jump between sections, filter by diet or allergen, save a list to show the waiter, and switch to an evening theme.">
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf1e0;--card:#fffaf0;--ink:#2b4278;--gold:#7a5b20;--line:#be9b5f;--soft:#be9b5f40;--mute:#555f78;--fill:#2b4278;--on:#fbf1e0;--warn:#f0dcb4;--band:#f1dfbd;--top:96px;color-scheme:light}
+:root[data-theme="dark"]{--bg:#0d152b;--card:#16213f;--ink:#f3ead8;--gold:#dcb977;--line:#8d7443;--soft:#8d744355;--mute:#b9bfd1;--fill:#dcb977;--on:#0d152b;--warn:#3a3120;--band:#16213f;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "DM Sans",sans-serif;padding-bottom:80px}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+button{font:14px "DM Sans",sans-serif;color:var(--ink);background:none;border:1px solid var(--line);border-radius:99px;padding:7px 12px;cursor:pointer}
+button[aria-pressed=true]{background:var(--fill);border-color:var(--fill);color:var(--on)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#top{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line)}
+.row{max-width:640px;margin:0 auto;display:flex;align-items:center;gap:6px;padding:6px 10px}
+.row img{width:36px;height:36px;border-radius:50%;flex:none}
+#nav{flex:1;display:flex;justify-content:center;gap:2px;min-width:0}
+#nav button{border:0;font-weight:500;font-size:13px;padding:9px;white-space:nowrap}
+#nav button[aria-pressed=true]{background:var(--fill);color:var(--on)}
+#fbtn{font-size:13px}
+.sub{padding-top:0}
+#jump{flex:1;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;min-width:0}
+#jump button{font:italic 15px Cardo,serif;white-space:nowrap;border-color:var(--soft);padding:4px 12px}
+#mode{flex:none;width:34px;height:34px;padding:0}
+.hello{text-align:center;margin:10px 0 0;font:italic 15px Cardo,serif;color:var(--mute)}
+.kind{text-align:center;margin:0;color:var(--gold);font-size:11px;letter-spacing:.25em;text-transform:uppercase}
+#filters{margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--card)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}.lab{font-size:13px;color:var(--mute);margin:0}
+#warn{font-size:13px;background:var(--warn);border-radius:8px;padding:10px 12px}
+section{scroll-margin-top:var(--top);margin-top:30px}
+h2{font:700 22px Cardo,serif;text-align:center;margin:0 -16px 6px;padding:10px 16px;background:var(--band);border-block:2px solid var(--line)}
+h2::before,h2::after{content:"⚜";font-size:13px;color:var(--gold);margin:0 10px;vertical-align:2px}
+section>h2{position:sticky;top:var(--top);z-index:2}
+.box h2{margin:0 0 6px;background:none;border:0;padding:0}
+.note{font:italic 14.5px Cardo,serif;color:var(--mute);text-align:center;margin:4px 0 8px}
+article{display:flex;gap:13px;padding:13px 0;border-bottom:1px solid var(--soft)}
+article img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none;cursor:zoom-in}
+article.big{flex-direction:column;gap:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;padding:0;margin:12px 0}
+article.big img{width:100%;height:230px;border-radius:0}article.big .t{padding:12px 14px 14px}
+.t{flex:1;min-width:0}.h{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+h3{margin:0;font:500 15.5px "DM Sans",sans-serif}.big h3{font:700 20px Cardo,serif}
+.pr{color:var(--gold);white-space:nowrap;font-variant-numeric:tabular-nums}
+.d{margin:3px 0;font:italic 16px/1.4 Cardo,serif;color:var(--mute)}
+.m{font-size:12px;color:var(--gold)}
+.chef{display:inline-block;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;background:var(--fill);color:var(--on);border-radius:3px;padding:2px 7px;margin-bottom:5px}
+.add{margin-top:8px;font-size:13px;padding:5px 12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.grid article{flex-direction:column;gap:2px;padding:10px 0}.grid h3{font-size:14px}
+.grid .foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
+.grid .add{margin:0;width:30px;height:30px;padding:0;font-size:17px}
+.out{opacity:.5}.out .pr{text-decoration:line-through}
+footer{padding-top:28px;font-size:13px;color:var(--mute);text-align:center}
+#listbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:600px;margin:auto;z-index:4;background:var(--fill);color:var(--on);border:0;padding:14px 20px;font-weight:500;display:flex;justify-content:space-between;box-shadow:0 6px 24px #0005}
+.sheet{position:fixed;inset:0;z-index:5;background:#0009;display:flex;align-items:flex-end;justify-content:center}
+.box{background:var(--bg);width:100%;max-width:640px;max-height:92%;overflow:auto;border-radius:20px 20px 0 0;padding:18px}
+.box img{width:100%;max-height:360px;object-fit:cover;border-radius:14px}
+.line{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--soft)}.line span:first-child{flex:1}
+.line button{width:30px;height:30px;padding:0}
+select,input[type=text],textarea{font:14px "DM Sans",sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:7px;max-width:100%}
+input[type=text]{width:74px}textarea{width:100%;height:120px}
+.sug img,.sug .dot{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:none}
+.sug .dot{display:grid;place-items:center;border:1px solid var(--line);color:var(--gold)}
+.line.sug span.dot{flex:none}.line.sug span:nth-child(2){flex:1}
+h4{font:italic 19px Cardo,serif;margin:18px 0 0;color:var(--gold)}
+#nudge{position:fixed;left:12px;right:12px;bottom:calc(72px + env(safe-area-inset-bottom,0px));max-width:600px;margin:auto;z-index:4;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 14px;display:flex;align-items:center;gap:10px;box-shadow:0 6px 24px #0004}
+#nudge span{flex:1;font:italic 16px Cardo,serif}
+.mine{background:var(--card);border:2px solid var(--fill);border-radius:14px;padding:4px 14px 8px}
+.extra{margin-top:28px;background:var(--band);border:1px dashed var(--line);border-radius:14px;padding:4px 14px 8px}
+.tag{font:500 12px "DM Sans",sans-serif;letter-spacing:.1em;text-transform:uppercase;margin:10px 0 2px}
+.line.sug button{width:auto;height:auto;padding:7px 12px;white-space:nowrap}
+.mine .line:last-child,.extra .line:last-child{border:0}
+:root[data-theme="blue"]{--bg:#fdfbf6;--card:#fff;--ink:#14285a;--gold:#8a6a26;--line:#c9a85c;--soft:#c9a85c38;--mute:#4f5a75;--fill:#14285a;--on:#fdfbf6;--warn:#f4ead2;--band:#f7f2e6}
+:root[data-theme="paris"]{--bg:#f7efe1;--card:#fffaf1;--ink:#1f4034;--gold:#8b2f3c;--line:#8b2f3c;--soft:#8b2f3c30;--mute:#565b50;--fill:#1f4034;--on:#f7efe1;--warn:#efdccb;--band:#efe2cc}
+:root[data-theme="blue"] section{margin-top:44px}:root[data-theme="blue"] article{padding:17px 0}
+#themes{max-width:640px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:0 10px 8px}
+#themes button{font-size:13px;display:flex;align-items:center;gap:6px}
+#themes i{width:13px;height:13px;border-radius:50%;border:1px solid #be9b5f}
+/* slimmer, quieter type */
+section{margin-top:22px}
+section>h2{font:400 19px Cardo,serif;background:var(--bg);border:0;border-bottom:1px solid var(--line);margin:0 0 2px;padding:7px 0 5px}
+section>h2::before,section>h2::after{font-size:10px;margin:0 8px}
+body{font-size:14px}h3{font-size:14.5px}.big h3{font-size:17px}.d{font-size:14.5px}.m{font-size:11.5px}.note{font-size:13.5px}
+article img.ph{cursor:default;object-fit:contain;border:1px solid var(--soft)}
+:root{--stripe:#a9bedb}
+:root[data-theme="blue"]{--stripe:#8fa8d0}:root[data-theme="dark"]{--stripe:#2c3c66}:root[data-theme="paris"]{--stripe:#c98d93}
+.stripes{height:34px;background:repeating-linear-gradient(90deg,transparent 0 17px,var(--stripe) 17px 51px,transparent 51px 68px);background-position:center top;opacity:.75}
+section>h2{border-block:3px double var(--stripe);padding:6px 0}
+#nav button{font-weight:700;font-size:12.5px;padding:8px 6px}#nav{gap:0;overflow:hidden}.row:first-child{gap:4px;padding-inline:8px}.row:first-child img{width:30px;height:30px}#fbtn{padding:7px 9px;font-size:12px}
+.vg{display:inline-grid;place-items:center;width:19px;height:19px;border:1px solid currentColor;border-radius:50%;font:700 8.5px "DM Sans",sans-serif;font-style:normal;color:var(--gold);margin-left:6px;vertical-align:2px}
+#done{background:#4a6fa5;border-color:#4a6fa5;color:#fff;font-weight:500;margin-right:8px}
+#toast{position:fixed;top:calc(var(--top) + 8px);left:50%;transform:translateX(-50%);z-index:6;background:var(--fill);color:var(--on);border-radius:99px;padding:6px 14px;font-size:13px;white-space:nowrap}
+</style></head><body>
+<div id="top"><div class="row"><img src="logo.png" alt="Maison"><nav id="nav" aria-label="Menus"></nav><button id="fbtn" type="button" aria-expanded="false">Filter</button></div>
+<div class="row sub"><div id="jump"></div><button id="mode" type="button" aria-label="Change colour theme">◐</button></div></div>
+<div class="stripes" aria-hidden="true"></div>
+<main class="wrap">
+<p class="hello">Bienvenue, take your time.</p>
+<div id="filters" hidden><p class="lab">Show only</p><div class="chips" id="show"></div><p class="lab">I need to avoid</p><div class="chips" id="avoid"></div><button id="done" type="button">Done</button><button id="clear" type="button">Clear all filters</button></div>
+<p id="warn" hidden>Dishes that list or may contain what you chose are hidden, along with dishes we have not checked. This is a guide only and kitchen cross-contact is possible. Please tell your server about your allergy before ordering.</p>
+<div id="main"><p>Loading the menu…</p></div>
+<footer>⚜ Maison Signature · V vegetarian · VG vegan<br>Allergen notes are a guide. Please tell your server about any allergy before ordering.<br><a href="index.html#find" style="color:inherit">Find us</a></footer></main>
+<div class="stripes" aria-hidden="true"></div>
+<div id="toast" role="status" hidden></div>
+<button id="listbar" type="button" hidden></button>
+<div id="nudge" role="status" hidden></div>
+<div id="sheet" class="sheet" hidden><div class="box" id="box" role="dialog" aria-modal="true"></div></div>
+<script src="config.js"></script>
+<script>
+const $=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const id=x=>document.getElementById(x);
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const btn=(c,x,f)=>{const b=$('button',c,x);b.type='button';b.onclick=f;return b};
+let DATA,current,list=load('maison-list',{}),all={},meta={};
+const only=new Set(),avoid=new Set();
+const TESTS={'Vegetarian':i=>i.diet==='V'||i.diet==='VG','Vegan':i=>i.diet==='VG','Maison Signatures':i=>i.favourite,"Chef's picks":i=>i.chef};
+const passes=i=>[...only].every(k=>TESTS[k](i))&&(!avoid.size||(!i.unchecked&&![...i.allergens,...(i.mayContain||[])].some(a=>avoid.has(a))));
+const THEMES=[['light','Maison Warm','#fbf1e0'],['blue','Maison Blue','#14285a'],['dark','Evening','#0d152b'],['paris','Parisian','#8b2f3c']];
+function theme(t){if(!THEMES.some(x=>x[0]===t))t='light';document.documentElement.dataset.theme=t;}
+const hour=new Date().getHours();
+let toast;
+id('mode').onclick=()=>{const at=THEMES.findIndex(x=>x[0]===document.documentElement.dataset.theme),[t,name]=THEMES[(at+1)%THEMES.length];theme(t);save('maison-mode',t);const n=id('toast');n.textContent=name;n.hidden=false;clearTimeout(toast);toast=setTimeout(()=>n.hidden=true,1500)};
+const open=()=>{id('sheet').hidden=false;document.body.style.overflow='hidden'};
+const close=()=>{id('sheet').hidden=true;document.body.style.overflow=''};
+id('sheet').onclick=e=>{if(e.target===id('sheet'))close()};
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+function change(k,n){list[k]=(list[k]||0)+n;if(list[k]<1)delete list[k];save('maison-list',list);bar()}
+const count=()=>Object.keys(list).reduce((n,k)=>n+(all[k]&&!all[k].soldOut?list[k]:0),0);
+function bar(){const n=count(),b=id('listbar');b.hidden=!n;b.textContent='';if(n)b.append($('span','','My list · '+n),$('span','','View ›'))}
+function kind(k){const[m,t]=meta[k];if(m==='drinks')return t==='Water'?'water':'drink';if(t==='Something Sweet')return'sweet';if(m==='breakfast')return'breakfast';if(t==='On the Side')return'side';if(t==='Mains'||t==='Sandwiches & Salad')return'main';return'starter'}
+const treats=['Iced Crème Brûlée Latte','Parisian Hot Chocolate','Pistachio Cold Foam Latte','Vanilla Shake','Salted Caramel Shake'];
+function ideas(){
+ const keys=Object.keys(list).filter(k=>all[k]&&!all[k].soldOut),has=new Set(keys.map(kind)),names=new Set(keys.map(k=>all[k].name)),out=[];
+ const add=(title,picks)=>{const found=picks.map(n=>Object.keys(all).find(k=>all[k].name===n)).filter(k=>k&&!names.has(all[k].name)&&!all[k].soldOut&&passes(all[k])).slice(0,2);if(found.length)out.push([title,found])};
+ if(!keys.length)return out;
+ if(has.has('starter')&&!has.has('main'))add('Make it a meal',['Steak Frites','Sole Meunière','Beef Bourguignon','Asparagus Risotto']);
+ if(has.has('main')&&!has.has('side'))add('An extra side for the table',['French Beans','Creamed Leeks','French Peas & Butter Lettuce']);
+ if(!has.has('drink'))add('Something to sip',has.has('breakfast')||has.has('sweet')&&!has.has('main')?['Orange Juice','Cappuccino','Café au Lait','Bleu et Violet']:['Bleu et Violet','Classic Lemonade','Pamplemousse','Sparkling Water']);
+ if(has.has('main')&&!has.has('starter'))add('To share while you wait',['Spicy Baked Camembert','Crispy Calamari','Wild Mushroom Arancini']);
+ if(has.has('breakfast')&&!has.has('sweet'))add('Something sweet to share',['Poached Pear Pancakes','Coffee & Cinnamon Toast','Lime Crêpes']);
+ if((has.has('main')||has.has('starter'))&&!keys.some(k=>treats.includes(all[k].name)))add('To finish',treats);
+ return out.slice(0,3)}
+function showList(){
+ const box=id('box');box.textContent='';id('nudge').hidden=true;box.append($('h2','','My list'),$('p','note','This is not an order yet. Show it to your waiter.'));
+ const mine=$('div','mine');mine.append($('p','tag','✓ Your picks ('+count()+')'));box.append(mine);
+ for(const k in list){const i=all[k];if(!i||i.soldOut)continue;const l=$('div','line');
+  l.append($('span','',i.name),btn('','−',()=>{change(k,-1);showList()}),$('b','',list[k]),btn('','+',()=>{change(k,1);showList()}));mine.append(l)}
+ if(!count()){close();return}
+ const more=ideas(),extra=$('div','extra');
+ if(more.length){extra.append($('p','tag','Not added yet · you may also like'));box.append(extra)}
+ for(const[title,keys]of more){extra.append($('h4','',title));
+  for(const k of keys){const i=all[k],l=$('div','line sug');let pic;pic=$('img');pic.src=i.photo||'logo.png';pic.alt='';
+   const a=btn('','+ Add',()=>{const y=box.scrollTop;change(k,1);showList();box.scrollTop=y});a.setAttribute('aria-label','Add '+i.name);l.append(pic,$('span','',i.name),a);extra.append(l)}}
+ const r=$('p');r.append(btn('','Back to menu',close),' ',btn('','Clear list',()=>{list={};save('maison-list',list);bar();close()}));box.append(r);open()}
+const nudged=new Set();let timer;
+function nudge(){const g=ideas()[0];if(!g||nudged.has(g[0]))return;nudged.add(g[0]);const k=g[1][0],n=id('nudge');n.textContent='';
+ n.append($('span','','Lovely with it: '+all[k].name),btn('','Add',()=>{change(k,1);n.hidden=true}),btn('','✕',()=>n.hidden=true));n.lastChild.setAttribute('aria-label','No thanks');n.hidden=false;clearTimeout(timer);timer=setTimeout(()=>n.hidden=true,7000)}
+id('listbar').onclick=showList;
+function detail(i){const box=id('box');box.textContent='';const g=$('img');g.src=i.photo;g.alt=i.name;box.append(g,$('h2','',i.name));if(i.desc)box.append($('p','note',i.desc));box.append(btn('','Close',close));open()}
+function card(i,k,compact){
+ const S=DATA.settings,big=S.largeCards&&!compact&&i.photo&&(i.favourite||(S.chefPicks&&i.chef)),a=$('article',(big?'big ':'')+(i.soldOut?'out':'')),t=$('div','t'),h=$('div','h');
+ if(!compact){const g=$('img',i.photo?'':'ph');g.src=i.photo||'logo.png';g.alt=i.photo?i.name:'';g.loading='lazy';if(i.photo)g.onclick=()=>detail(i);a.append(g)}
+ if(S.chefPicks&&i.chef)t.append($('span','chef',"Chef's recommendation"));
+ h.append($('h3','',i.name+(i.favourite?' ⚜':'')));if(!compact)h.append($('span','pr',i.price));t.append(h);
+ if(i.soldOut)t.append($('div','m','Back soon'));
+ const d=i.desc?$('p','d',i.desc):null;if(d)t.append(d);
+ if(i.diet){const v=$('span','vg',i.diet);v.title=i.diet==='VG'?'Vegan':'Vegetarian';v.setAttribute('aria-label',v.title);(d||h.firstChild).append(v)}
+ if(i.allergens.length)t.append($('div','m','Contains '+i.allergens.join(', ')));
+ if(i.mayContain)t.append($('div','m','May contain '+i.mayContain.join(', ')));
+ a.append(t);
+ let add;if(!i.soldOut){add=btn('add',compact?'+':'+ My list',()=>{change(k,1);nudge();add.textContent=compact?'✓':'✓ Added';setTimeout(()=>add.textContent=compact?'+':'+ My list',900)});add.setAttribute('aria-label','Add '+i.name+' to my list')}
+ if(compact){const f=$('div','foot');f.append($('span','pr',i.price));if(add)f.append(add);a.append(f)}else if(add)t.append(add);
+ return a}
+function show(mid){
+ const m=DATA.menus.find(x=>x.id===mid)||DATA.menus[0],main=id('main'),jump=id('jump');main.textContent='';jump.textContent='';current=m.id;
+ document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===m.id));
+ const n=only.size+avoid.size;id('fbtn').textContent=n?'Filter ('+n+')':'Filter';id('warn').hidden=!avoid.size;
+ m.sections.forEach((s,x)=>{
+  const items=s.items.filter(passes);if(!items.length)return;
+  const sec=$('section');sec.id='s'+x;sec.append($('h2','',s.title));if(s.note)sec.append($('p','note',s.note));
+  const box=$('div',s.compact?'grid':'');for(const i of items)box.append(card(i,m.id+'|'+i.name,s.compact));sec.append(box);main.append(sec);
+  const b=btn('',s.title,()=>sec.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}));b.dataset.s=sec.id;jump.append(b)});
+ if(!main.children.length)main.append($('p','note','Nothing on this menu matches your filters. Try another menu tab or ask your server.'));
+ spy()}
+function spy(){let on;document.querySelectorAll('#main section').forEach(s=>{if(!on||s.getBoundingClientRect().top<id('top').offsetHeight+40)on=s.id});
+ document.querySelectorAll('#jump button').forEach(b=>{const a=b.dataset.s===on;if(a&&b.getAttribute('aria-pressed')!=='true')id('jump').scrollTo({left:b.offsetLeft-id('jump').offsetLeft-40});b.setAttribute('aria-pressed',a)})}
+addEventListener('scroll',spy,{passive:true});
+function staff(){
+ const box=id('box');box.textContent='';box.append($('h2','','Staff changes'),$('p','note','Pick your changes, copy them and send them to Claude. Nothing is live until the menu is updated.'));
+ const rows=[];
+ for(const[key,name] of [['chefPicks',"Show chef's recommendations"],['largeCards','Show large photo cards']]){const l=$('label','line'),c=$('input');c.type='checkbox';c.checked=DATA.settings[key];l.append($('span','',name),c);box.append(l);rows.push(()=>c.checked!==DATA.settings[key]?`${name}: ${c.checked?'on':'off'}`:null)}
+ for(const m of DATA.menus)for(const s of m.sections){
+  const d=$('details'),sum=$('summary','',m.label+' · '+s.title);sum.style.padding='9px 0';d.append(sum);
+  let sel;if(!s.compact){sel=$('select');sel.setAttribute('aria-label',"Chef's recommendation for "+s.title);sel.append(new Option('No recommendation',''));for(const i of s.items)sel.append(new Option(i.name,i.name,i.chef,i.chef));d.append($('p','lab',"Chef's recommendation"),sel)}
+  const was=(s.items.find(i=>i.chef)||{}).name||'';
+  if(sel)rows.push(()=>sel.value!==was?`${s.title}: chef's recommendation = ${sel.value||'none'}`:null);
+  for(const i of s.items){const l=$('div','line'),p=$('input'),c=$('input');p.type='text';p.value=i.price;p.setAttribute('aria-label','Price of '+i.name);c.type='checkbox';c.checked=i.soldOut;
+   const lab=$('label');lab.append(c,' sold out');l.append($('span','',i.name),p,lab);d.append(l);
+   rows.push(()=>[p.value.trim()!==i.price?`${i.name}: price ${p.value.trim()}`:null,c.checked!==i.soldOut?`${i.name}: ${c.checked?'sold out':'available again'}`:null].filter(Boolean).join('\n')||null)}
+  box.append(d)}
+ const out=$('textarea');out.readOnly=true;out.hidden=true;out.setAttribute('aria-label','Changes to send');
+ const msg=$('p','note','');const r=$('p');
+ r.append(btn('','Copy changes',()=>{const t=rows.map(f=>f()).filter(Boolean).join('\n');if(!t){msg.textContent='No changes yet.';out.hidden=true;return}out.value='Update the Maison menu:\n'+t;out.hidden=false;out.select();
+   const no=()=>msg.textContent='Select the text below and copy it.';try{navigator.clipboard.writeText(out.value).then(()=>msg.textContent='Copied. Paste it into your chat with Claude.',no)}catch(e){no()}}),' ',btn('','Close',()=>{close();try{history.replaceState(null,'','#'+current)}catch(e){}}));
+ box.append(r,msg,out);open()}
+function csv(t){const rows=[[]];let c='',q=false;for(let i=0;i<t.length;i++){const x=t[i];if(q){if(x==='"'){if(t[i+1]==='"'){c+='"';i++}else q=false}else c+=x}else if(x==='"')q=true;else if(x===','){rows.at(-1).push(c);c=''}else if(x==='\n'){rows.at(-1).push(c);c='';rows.push([])}else if(x!=='\r')c+=x}rows.at(-1).push(c);return rows}
+// Sheet values replace the saved ones; blank or unreadable cells keep the saved value
+function merge(d,text){const[head,...rows]=csv(text.replace(/^﻿/,'')),col=n=>head.findIndex(h=>h.trim().toLowerCase()===n),at=col('id');if(at<0)return;
+ const by={};for(const r of rows)by[(r[at]||'').trim()]=r;
+ for(const m of d.menus)for(const s of m.sections)for(const i of s.items){const r=by[i.id];if(!r)continue;const v=n=>(r[col(n)]||'').trim();
+  const p=v('price').replace(/,/g,'');if(/^\d+$/.test(p))i.price=Number(p).toLocaleString('en-US');
+  if(col('sold out')>=0)i.soldOut=['yes','y','true','1'].includes(v('sold out').toLowerCase());
+  if(v('name'))i.name=v('name');if(v('description'))i.desc=v('description');
+  const f=v('photo');if(f)i.photo=/^https:\/\//.test(f)?f:f.replace(/^.*\//,'')}}
+async function getMenu(){const d=await(await fetch('menu.json',{cache:'no-cache'})).json();
+ if(window.SHEET_CSV){try{const c=new AbortController(),t=setTimeout(()=>c.abort(),5000),r=await fetch(window.SHEET_CSV,{signal:c.signal,cache:'no-store'});clearTimeout(t);if(r.ok)merge(d,await r.text())}catch(e){}}
+ return d}
+getMenu().then(d=>{
+ DATA=d;for(const m of d.menus){for(const s of m.sections)for(const i of s.items){all[m.id+'|'+i.name]=i;meta[m.id+'|'+i.name]=[m.id,s.title]}
+  const b=btn('',m.label,()=>{show(m.id);scrollTo(0,0);try{history.replaceState(null,'','#'+m.id)}catch(e){}});b.dataset.id=m.id;id('nav').append(b)}
+ const chip=(box,label,v,set)=>{const b=btn('',label,()=>{set.has(v)?set.delete(v):set.add(v);b.setAttribute('aria-pressed',set.has(v));show(current)});b.setAttribute('aria-pressed','false');id(box).append(b)};
+ for(const k in TESTS)if(k!=="Chef's picks"||d.settings.chefPicks)chip('show',k,k,only);
+ for(const a of ['gluten','dairy','egg','nuts','fish','shellfish or molluscs','soy','sesame','mustard','celery','sulphites'])chip('avoid',a[0].toUpperCase()+a.slice(1),a,avoid);
+ id('clear').onclick=()=>{only.clear();avoid.clear();document.querySelectorAll('.chips button').forEach(b=>b.setAttribute('aria-pressed','false'));show(current)};
+ id('done').onclick=()=>{id('filters').hidden=true;id('fbtn').setAttribute('aria-expanded','false');scrollTo(0,0)};
+ id('fbtn').onclick=()=>{const f=id('filters');f.hidden=!f.hidden;id('fbtn').setAttribute('aria-expanded',!f.hidden);if(!f.hidden)scrollTo(0,0)};
+ const route=()=>{const h=location.hash.slice(1);const m=d.menus.some(x=>x.id===h)?h:current||(hour<12?'breakfast':'lunch');show(m);if(h==='staff')staff()};
+ const fit=()=>document.documentElement.style.setProperty('--top',id('top').offsetHeight+'px');fit();addEventListener('resize',fit);
+ route();bar();addEventListener('hashchange',route);
+}).catch(()=>{id('main').textContent='The menu did not load. Please refresh, or ask your server for a printed menu.'});
+</script></body></html>

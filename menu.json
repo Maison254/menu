@@ -1,0 +1,1759 @@
+{
+ "settings": {
+  "chefPicks": false,
+  "largeCards": false
+ },
+ "menus": [
+  {
+   "id": "breakfast",
+   "label": "Breakfast",
+   "sections": [
+    {
+     "title": "Eggs Benedict",
+     "note": "",
+     "items": [
+      {
+       "name": "Smoked Salmon",
+       "price": "1,350",
+       "desc": "Poached eggs, toasted English muffin, silky hollandaise, smoked salmon, buttered spinach",
+       "allergens": [
+        "egg",
+        "dairy",
+        "gluten",
+        "fish"
+       ],
+       "diet": "",
+       "favourite": true,
+       "chef": true,
+       "soldOut": false,
+       "photo": "smoked-salmon.jpg",
+       "id": "breakfast-001"
+      },
+      {
+       "name": "Classic",
+       "price": "1,100",
+       "desc": "Poached eggs, toasted English muffin, silky hollandaise, turkey ham, chives",
+       "allergens": [
+        "egg",
+        "dairy",
+        "gluten"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "classic.jpg",
+       "id": "breakfast-002"
+      },
+      {
+       "name": "Pulled Beef",
+       "price": "1,250",
+       "desc": "Poached eggs, toasted English muffin, silky hollandaise, slow-cooked beef, jus",
+       "allergens": [
+        "egg",
+        "dairy",
+        "gluten"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "pulled-beef.jpg",
+       "mayContain": [
+        "celery"
+       ],
+       "id": "breakfast-003"
+      },
+      {
+       "name": "Forestière",
+       "price": "1,150",
+       "desc": "Poached eggs, toasted English muffin, silky hollandaise, buttered mushrooms, truffle",
+       "allergens": [
+        "egg",
+        "dairy",
+        "gluten"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "foresti-re.jpg",
+       "id": "breakfast-004"
+      },
+      {
+       "name": "Belgian",
+       "price": "1,300",
+       "desc": "Poached eggs on brioche, beef bacon, caramelised onions, béarnaise",
+       "allergens": [
+        "gluten",
+        "egg",
+        "dairy",
+        "sulphites"
+       ],
+       "diet": "",
+       "favourite": true,
+       "chef": false,
+       "soldOut": false,
+       "photo": "belgian.jpg",
+       "id": "breakfast-005"
+      }
+     ],
+     "compact": false
+    },
+    {
+     "title": "Traditional",
+     "note": "",
+     "items": [
+      {
+       "name": "Maison Breakfast",
+       "price": "1,700",
+       "desc": "Creamy scrambled eggs, smoked salmon, cream cheese, onion jam, butter croissant, brie",
+       "allergens": [
+        "egg",
+        "fish",
+        "dairy",
+        "gluten"
+       ],
+       "diet": "",
+       "favourite": true,
+       "chef": true,
+       "soldOut": false,
+       "photo": "maison-breakfast.jpg",
+       "id": "breakfast-006"
+      },
+      {
+       "name": "Full English",
+       "price": "1,500",
+       "desc": "Fried eggs, beef bacon and sausages, baked beans, mushrooms, tomatoes, sourdough",
+       "allergens": [
+        "egg",
+        "gluten",
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "full-english.jpg",
+       "mayContain": [
+        "sulphites",
+        "mustard"
+       ],
+       "id": "breakfast-007"
+      },
+      {
+       "name": "Vegan Breakfast",
+       "price": "1,300",
+       "desc": "Scrambled tofu, sautéed mushrooms, tomatoes, fresh avocado, beans, sourdough",
+       "allergens": [
+        "gluten",
+        "soy"
+       ],
+       "diet": "VG",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "vegan-breakfast.jpg",
+       "id": "breakfast-008"
+      }
+     ],
+     "compact": false
+    },
+    {
+     "title": "Eggs",
+     "note": "",
+     "items": [
+      {
+       "name": "Beef Bacon Skillet",
+       "price": "1,400",
+       "desc": "Sizzling pan of sunny-side eggs, crispy potatoes, beef bacon, tomatoes",
+       "allergens": [
+        "egg",
+        "gluten",
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": true,
+       "soldOut": false,
+       "photo": "beef-bacon-skillet.jpg",
+       "id": "breakfast-009"
+      },
+      {
+       "name": "French Omelette",
+       "price": "1,200",
+       "desc": "Soft folded omelette, mushrooms, cheddar, chives, sourdough, side salad",
+       "allergens": [
+        "egg",
+        "dairy",
+        "gluten"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "french-omelette.jpg",
+       "id": "breakfast-010"
+      },
+      {
+       "name": "Two Eggs Any Style",
+       "price": "1,000",
+       "desc": "Two eggs cooked your way with warm, buttered sourdough",
+       "allergens": [
+        "egg",
+        "gluten",
+        "dairy"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "breakfast-011"
+      }
+     ],
+     "compact": false
+    },
+    {
+     "title": "Healthy",
+     "note": "",
+     "items": [
+      {
+       "name": "Smashed Avocado Toast",
+       "price": "1,200",
+       "desc": "Smashed avocado, soft-boiled egg, cherry tomatoes, peppery rocket, sourdough",
+       "allergens": [
+        "egg",
+        "gluten"
+       ],
+       "diet": "V",
+       "favourite": true,
+       "chef": true,
+       "soldOut": false,
+       "photo": "smashed-avocado-toast.jpg",
+       "id": "breakfast-012"
+      },
+      {
+       "name": "Beetroot Hummus Toast",
+       "price": "1,100",
+       "desc": "Earthy beetroot hummus, avocado, crumbled feta, rocket, wholegrain toast",
+       "allergens": [
+        "dairy",
+        "gluten",
+        "sesame"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "beetroot-hummus-toast.jpg",
+       "id": "breakfast-013"
+      },
+      {
+       "name": "Strawberry Protein Bowl",
+       "price": "1,200",
+       "desc": "Creamy strawberry-banana yogurt, crunchy granola, fresh berries, chia",
+       "allergens": [
+        "dairy",
+        "gluten"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "strawberry-protein-bowl.jpg",
+       "mayContain": [
+        "nuts"
+       ],
+       "id": "breakfast-014"
+      },
+      {
+       "name": "Mango Protein Bowl",
+       "price": "1,200",
+       "desc": "Creamy mango-banana yogurt, crunchy granola, juicy mango, coconut",
+       "allergens": [
+        "dairy",
+        "gluten"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "mango-protein-bowl.jpg",
+       "mayContain": [
+        "nuts"
+       ],
+       "id": "breakfast-015"
+      }
+     ],
+     "compact": false
+    },
+    {
+     "title": "Something Sweet",
+     "note": "",
+     "items": [
+      {
+       "name": "Caramelised Brioche Toast",
+       "price": "1,400",
+       "desc": "Caramelised brioche, vanilla cream and berry compote, or toasted coconut",
+       "allergens": [
+        "gluten",
+        "dairy",
+        "egg"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "caramelised-brioche-toast.jpg",
+       "id": "breakfast-016"
+      },
+      {
+       "name": "Coffee & Cinnamon Toast",
+       "price": "1,400",
+       "desc": "Espresso-cinnamon brioche French toast, piped with smooth coffee cream",
+       "allergens": [
+        "gluten",
+        "dairy",
+        "egg"
+       ],
+       "diet": "V",
+       "favourite": true,
+       "chef": false,
+       "soldOut": false,
+       "photo": "coffee-cinnamon-toast.jpg",
+       "id": "breakfast-017"
+      },
+      {
+       "name": "Poached Pear Pancakes",
+       "price": "1,500",
+       "desc": "Fluffy pancakes, tender poached apple and pear, crunchy dukkah",
+       "allergens": [
+        "gluten",
+        "dairy",
+        "egg",
+        "nuts",
+        "sesame"
+       ],
+       "diet": "V",
+       "favourite": true,
+       "chef": true,
+       "soldOut": false,
+       "photo": "poached-pear-pancakes.jpg",
+       "id": "breakfast-018"
+      },
+      {
+       "name": "Chocolate & Orange Crêpes",
+       "price": "1,200",
+       "desc": "Delicate folded crêpes, rich chocolate cream, cocoa, candied orange",
+       "allergens": [
+        "gluten",
+        "dairy",
+        "egg"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "chocolate-orange-cr-pes.jpg",
+       "mayContain": [
+        "soy"
+       ],
+       "id": "breakfast-019"
+      },
+      {
+       "name": "Lime Crêpes",
+       "price": "1,200",
+       "desc": "Delicate folded crêpes, tangy lemon-lime curd, fresh lime zest",
+       "allergens": [
+        "gluten",
+        "dairy",
+        "egg"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "lime-cr-pes.jpg",
+       "id": "breakfast-020"
+      },
+      {
+       "name": "Banana & Date Pancakes",
+       "price": "1,500",
+       "desc": "Fluffy pancakes, caramelised banana, sweet dates, crunchy candied walnuts",
+       "allergens": [
+        "gluten",
+        "dairy",
+        "egg",
+        "nuts"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "breakfast-021"
+      }
+     ],
+     "compact": false
+    }
+   ]
+  },
+  {
+   "id": "lunch",
+   "label": "Lunch & Dinner",
+   "sections": [
+    {
+     "title": "Bites · Froides",
+     "note": "",
+     "items": [
+      {
+       "name": "Smoked Salmon Pizza",
+       "price": "4,000",
+       "desc": "Silky smoked salmon, cool dill crème fraîche, shallots, briny capers",
+       "allergens": [
+        "gluten",
+        "dairy",
+        "fish"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "lunch-022"
+      },
+      {
+       "name": "Steak Tartare",
+       "price": "1,450",
+       "desc": "Hand-chopped raw beef, egg yolk, capers, gherkins, crisp sourdough",
+       "allergens": [
+        "gluten",
+        "egg"
+       ],
+       "diet": "",
+       "favourite": true,
+       "chef": true,
+       "soldOut": false,
+       "photo": "steak-tartare.jpg",
+       "mayContain": [
+        "mustard"
+       ],
+       "id": "lunch-023"
+      },
+      {
+       "name": "Tuna Carpaccio",
+       "price": "1,400",
+       "desc": "Delicate slices of raw tuna, zesty lemon, lime, capers, parmesan",
+       "allergens": [
+        "fish",
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "tuna-carpaccio.jpg",
+       "id": "lunch-024"
+      },
+      {
+       "name": "Spiced Prawns",
+       "price": "1,600",
+       "desc": "Paprika-spiced prawns, creamy avocado-coriander mousse, warm toasted bread",
+       "allergens": [
+        "shellfish or molluscs",
+        "gluten"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "spiced-prawns.jpg",
+       "id": "lunch-025"
+      }
+     ],
+     "compact": false
+    },
+    {
+     "title": "Bites · Chaudes",
+     "note": "",
+     "items": [
+      {
+       "name": "Pulled Beef Croquettes",
+       "price": "1,350",
+       "desc": "Crisp golden pulled beef and potato bites, cheese, smoky dip",
+       "allergens": [
+        "gluten",
+        "egg",
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "pulled-beef-croquettes.jpg",
+       "mayContain": [
+        "mustard"
+       ],
+       "id": "lunch-026"
+      },
+      {
+       "name": "Crispy Calamari",
+       "price": "1,650",
+       "desc": "Crisp paprika-dusted calamari rings, ginger-saffron mayo, fresh lemon",
+       "allergens": [
+        "gluten",
+        "egg",
+        "shellfish or molluscs"
+       ],
+       "diet": "",
+       "favourite": true,
+       "chef": true,
+       "soldOut": false,
+       "photo": "crispy-calamari.jpg",
+       "mayContain": [
+        "mustard"
+       ],
+       "id": "lunch-027"
+      },
+      {
+       "name": "Wild Mushroom Arancini",
+       "price": "1,250",
+       "desc": "Crisp golden risotto balls, earthy wild mushroom, melting mozzarella",
+       "allergens": [
+        "gluten",
+        "dairy",
+        "egg"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "wild-mushroom-arancini.jpg",
+       "id": "lunch-028"
+      }
+     ],
+     "compact": false
+    },
+    {
+     "title": "To Share",
+     "note": "Sharing plates, all served with toasted baguette",
+     "items": [
+      {
+       "name": "Spicy Baked Camembert",
+       "price": "1,800",
+       "desc": "Molten camembert in brioche, garlic, thyme, warm chilli honey",
+       "allergens": [
+        "gluten",
+        "dairy",
+        "egg"
+       ],
+       "diet": "V",
+       "favourite": true,
+       "chef": true,
+       "soldOut": false,
+       "photo": "spicy-baked-camembert.jpg",
+       "id": "lunch-029"
+      },
+      {
+       "name": "Sweet Baked Camembert",
+       "price": "1,800",
+       "desc": "Molten camembert in brioche, sweet pear, honey, candied walnuts",
+       "allergens": [
+        "gluten",
+        "dairy",
+        "egg",
+        "nuts"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "sweet-baked-camembert.jpg",
+       "id": "lunch-030"
+      },
+      {
+       "name": "Cheese Fondue",
+       "price": "ask your server",
+       "desc": "Bubbling gruyère, gouda and emmental with garlic; veg or non-veg",
+       "allergens": [
+        "dairy",
+        "gluten"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "lunch-031"
+      },
+      {
+       "name": "Classic French Onion Dip",
+       "price": "1,800",
+       "desc": "Slow-cooked caramelised onions folded into a creamy chive dip",
+       "allergens": [
+        "dairy",
+        "gluten"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "classic-french-onion-dip.jpg",
+       "id": "lunch-032"
+      },
+      {
+       "name": "Salmon Rillettes",
+       "price": "1,450",
+       "desc": "Whipped fresh and smoked salmon, bright with dill and lemon",
+       "allergens": [
+        "fish",
+        "dairy",
+        "gluten"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "salmon-rillettes.jpg",
+       "id": "lunch-033"
+      },
+      {
+       "name": "Pistachio & Olive Tapenade",
+       "price": "1,350",
+       "desc": "Creamy labneh, savoury olive tapenade, crunchy crushed pistachios",
+       "allergens": [
+        "dairy",
+        "nuts",
+        "gluten"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "pistachio-olive-tapenade.jpg",
+       "mayContain": [
+        "fish"
+       ],
+       "id": "lunch-034"
+      },
+      {
+       "name": "Whipped Ricotta & Tomato",
+       "price": "1,250",
+       "desc": "Airy whipped ricotta, sweet roasted cherry tomatoes, golden honey",
+       "allergens": [
+        "dairy",
+        "gluten"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "lunch-035"
+      }
+     ],
+     "compact": false
+    },
+    {
+     "title": "Sandwiches & Salad",
+     "note": "",
+     "items": [
+      {
+       "name": "Croque Monsieur",
+       "price": "1,550",
+       "desc": "Toasted brioche, turkey ham, silky béchamel, grilled cheddar, salad, pickles",
+       "allergens": [
+        "gluten",
+        "dairy",
+        "egg"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "croque-monsieur.jpg",
+       "id": "lunch-036"
+      },
+      {
+       "name": "Croque Madame",
+       "price": "1,600",
+       "desc": "Golden brioche, turkey ham, béchamel, cheddar, fried egg, salad, pickles",
+       "allergens": [
+        "gluten",
+        "dairy",
+        "egg"
+       ],
+       "diet": "",
+       "favourite": true,
+       "chef": true,
+       "soldOut": false,
+       "photo": "croque-madame.jpg",
+       "id": "lunch-037"
+      },
+      {
+       "name": "Fresh Tuna Niçoise Toast",
+       "price": "1,600",
+       "desc": "Seared tuna, egg, crisp French beans, olives, tomatoes on baguette",
+       "allergens": [
+        "gluten",
+        "fish",
+        "egg"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "fresh-tuna-ni-oise-toast.jpg",
+       "mayContain": [
+        "mustard"
+       ],
+       "id": "lunch-038"
+      },
+      {
+       "name": "Spicy Honey Mustard Chicken",
+       "price": "1,500",
+       "desc": "Sticky glazed chicken thigh, crunchy slaw, pickles, brioche, dipping sauces",
+       "allergens": [
+        "gluten",
+        "egg",
+        "mustard",
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "spicy-honey-mustard-chicken.jpg",
+       "id": "lunch-039"
+      },
+      {
+       "name": "French Pulled Beef",
+       "price": "1,550",
+       "desc": "Tender pulled beef, melted gouda, onions, baguette, jus for dipping",
+       "allergens": [
+        "gluten",
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "french-pulled-beef.jpg",
+       "mayContain": [
+        "celery"
+       ],
+       "id": "lunch-040"
+      },
+      {
+       "name": "Garlic Butter Prawn Roll",
+       "price": "1,700",
+       "desc": "Juicy garlic-butter prawns, lemon, celery, toasted brioche, house salad",
+       "allergens": [
+        "shellfish or molluscs",
+        "gluten",
+        "dairy",
+        "egg",
+        "celery"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "garlic-butter-prawn-roll.jpg",
+       "id": "lunch-041"
+      },
+      {
+       "name": "House Citrus Salad",
+       "price": "1,200",
+       "desc": "Crisp leaves, juicy grapefruit and orange, almonds, mint, Dijon dressing",
+       "allergens": [
+        "nuts",
+        "mustard"
+       ],
+       "diet": "VG",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "house-citrus-salad.jpg",
+       "id": "lunch-042"
+      }
+     ],
+     "compact": false
+    },
+    {
+     "title": "Mains",
+     "note": "",
+     "items": [
+      {
+       "name": "Steak Frites",
+       "price": "3,700",
+       "desc": "14-day aged ribeye, golden fries, our house entrecôte sauce",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": true,
+       "chef": true,
+       "soldOut": false,
+       "photo": "steak-frites.jpg",
+       "mayContain": [
+        "mustard"
+       ],
+       "id": "lunch-043"
+      },
+      {
+       "name": "Beef Bourguignon",
+       "price": "3,000",
+       "desc": "Slow-braised tender beef, mushrooms, onions, carrots, velvety smoked mash",
+       "allergens": [
+        "dairy",
+        "gluten",
+        "celery"
+       ],
+       "diet": "",
+       "favourite": true,
+       "chef": false,
+       "soldOut": false,
+       "photo": "beef-bourguignon.jpg",
+       "mayContain": [
+        "sulphites"
+       ],
+       "id": "lunch-044"
+      },
+      {
+       "name": "Provençal Prawns",
+       "price": "3,500",
+       "desc": "King prawns, ripe tomato, garlic, fragrant herbs, warm toasted bread",
+       "allergens": [
+        "shellfish or molluscs",
+        "gluten"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "proven-al-prawns.jpg",
+       "id": "lunch-045"
+      },
+      {
+       "name": "Dijon Mustard Chicken",
+       "price": "2,800",
+       "desc": "Roast chicken breast in a velvety Dijon mustard and tarragon sauce",
+       "allergens": [
+        "dairy",
+        "mustard"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "dijon-mustard-chicken.jpg",
+       "id": "lunch-046"
+      },
+      {
+       "name": "Sole Meunière",
+       "price": "2,200",
+       "desc": "Delicate pan-fried sole, nutty brown butter, bright lemon, capers",
+       "allergens": [
+        "fish",
+        "dairy",
+        "gluten"
+       ],
+       "diet": "",
+       "favourite": true,
+       "chef": false,
+       "soldOut": false,
+       "photo": "sole-meuni-re.jpg",
+       "id": "lunch-047"
+      },
+      {
+       "name": "Vierge Snapper",
+       "price": "2,200",
+       "desc": "Pan-fried red snapper, fresh tomato-herb sauce vierge, lemon, toast",
+       "allergens": [
+        "fish",
+        "gluten"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "vierge-snapper.jpg",
+       "id": "lunch-048"
+      },
+      {
+       "name": "Gouda & Onion Beef Burger",
+       "price": "2,450",
+       "desc": "Juicy beef, melted gouda, sweet caramelised onions, house sauce, fries",
+       "allergens": [
+        "gluten",
+        "dairy",
+        "egg"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "lunch-049"
+      },
+      {
+       "name": "Asparagus Risotto",
+       "price": "2,000",
+       "desc": "Creamy risotto, tender asparagus, savoury parmesan, a squeeze of lemon",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "V",
+       "favourite": true,
+       "chef": false,
+       "soldOut": false,
+       "photo": "asparagus-risotto.jpg",
+       "mayContain": [
+        "celery"
+       ],
+       "id": "lunch-050"
+      },
+      {
+       "name": "Tuscan Chicken Fettuccine",
+       "price": "2,100",
+       "desc": "Grilled chicken, sun-dried tomatoes, spinach, silky parmesan sauce, fettuccine",
+       "allergens": [
+        "gluten",
+        "dairy",
+        "egg"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "tuscan-chicken-fettuccine.jpg",
+       "id": "lunch-051"
+      },
+      {
+       "name": "Leek Gratin",
+       "price": "1,950",
+       "desc": "Tender leeks baked in garlic cream, cheese, crisp golden crumb",
+       "allergens": [
+        "dairy",
+        "gluten"
+       ],
+       "diet": "V",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "lunch-052"
+      }
+     ],
+     "compact": false
+    },
+    {
+     "title": "On the Side",
+     "note": "Accompagnements",
+     "items": [
+      {
+       "name": "Mashed Potatoes",
+       "price": "400",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "unchecked": true,
+       "id": "lunch-053"
+      },
+      {
+       "name": "French Fries",
+       "price": "400",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "unchecked": true,
+       "id": "lunch-054"
+      },
+      {
+       "name": "Roasted New Potatoes",
+       "price": "400",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "unchecked": true,
+       "id": "lunch-055"
+      },
+      {
+       "name": "French Beans",
+       "price": "350",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "unchecked": true,
+       "id": "lunch-056"
+      },
+      {
+       "name": "French Peas & Butter Lettuce",
+       "price": "350",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "unchecked": true,
+       "id": "lunch-057"
+      },
+      {
+       "name": "Creamed Leeks",
+       "price": "400",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "unchecked": true,
+       "id": "lunch-058"
+      }
+     ],
+     "compact": true
+    }
+   ]
+  },
+  {
+   "id": "drinks",
+   "label": "Drinks",
+   "sections": [
+    {
+     "title": "Signature Mocktails",
+     "note": "",
+     "items": [
+      {
+       "name": "Bleu et Violet",
+       "price": "850",
+       "desc": "Star anise and mint-lime, layered from violet to clear",
+       "allergens": [],
+       "diet": "VG",
+       "favourite": true,
+       "chef": true,
+       "soldOut": false,
+       "photo": "bleu-et-violet.jpg",
+       "id": "drinks-059"
+      },
+      {
+       "name": "Ananas aux Épices",
+       "price": "850",
+       "desc": "Sunny pineapple and orange, gently spiced and refreshing",
+       "allergens": [],
+       "diet": "VG",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "ananas-aux-pices.jpg",
+       "id": "drinks-060"
+      },
+      {
+       "name": "Pamplemousse",
+       "price": "850",
+       "desc": "Zesty grapefruit and orange oleo, lime, sparkling soda",
+       "allergens": [],
+       "diet": "VG",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "pamplemousse.jpg",
+       "id": "drinks-061"
+      },
+      {
+       "name": "Framboise Spritz",
+       "price": "850",
+       "desc": "Bright raspberry and hibiscus, warming ginger, soda, over ice",
+       "allergens": [],
+       "diet": "VG",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "framboise-spritz.jpg",
+       "id": "drinks-062"
+      },
+      {
+       "name": "Hibiscus et Gingembre",
+       "price": "850",
+       "desc": "Tart crimson hibiscus, warming ginger and lively soda",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-063"
+      },
+      {
+       "name": "Fraise et Goyave",
+       "price": "850",
+       "desc": "Ripe strawberry and guava in a spicy virgin margarita",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-064"
+      },
+      {
+       "name": "Pastèque",
+       "price": "850",
+       "desc": "Light, chilled watermelon aqua fresca, freshly blended over ice",
+       "allergens": [],
+       "diet": "VG",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "past-que.jpg",
+       "id": "drinks-065"
+      }
+     ],
+     "compact": false
+    },
+    {
+     "title": "Fresh Lemonades",
+     "note": "Zesty imported lemons, sparkling water and your choice of flavour",
+     "items": [
+      {
+       "name": "Classic Lemonade",
+       "price": "700",
+       "desc": "",
+       "allergens": [],
+       "diet": "VG",
+       "favourite": true,
+       "chef": true,
+       "soldOut": false,
+       "photo": "classic-lemonade.jpg",
+       "id": "drinks-066"
+      },
+      {
+       "name": "Strawberry Lemonade",
+       "price": "700",
+       "desc": "",
+       "allergens": [],
+       "diet": "VG",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "strawberry-lemonade.jpg",
+       "id": "drinks-067"
+      },
+      {
+       "name": "Passion Lemonade",
+       "price": "700",
+       "desc": "",
+       "allergens": [],
+       "diet": "VG",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-068"
+      },
+      {
+       "name": "Watermelon & Rose Lemonade",
+       "price": "700",
+       "desc": "",
+       "allergens": [],
+       "diet": "VG",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-069"
+      }
+     ],
+     "compact": false
+    },
+    {
+     "title": "Speciality Drinks",
+     "note": "",
+     "items": [
+      {
+       "name": "Parisian Hot Chocolate",
+       "price": "950",
+       "desc": "Thick, velvety hot chocolate with whipped cream on the side",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": true,
+       "chef": true,
+       "soldOut": false,
+       "photo": "parisian-hot-chocolate.jpg",
+       "mayContain": [
+        "soy"
+       ],
+       "id": "drinks-070"
+      },
+      {
+       "name": "White Hot Chocolate",
+       "price": "950",
+       "desc": "",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "mayContain": [
+        "soy"
+       ],
+       "id": "drinks-071"
+      },
+      {
+       "name": "Iced Salted Coconut Latte",
+       "price": "850",
+       "desc": "Layered iced latte, salted coconut base and cool milk",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "iced-salted-coconut-latte.jpg",
+       "id": "drinks-072"
+      },
+      {
+       "name": "Iced Crème Brûlée Latte",
+       "price": "900",
+       "desc": "Iced latte, sweet custard cream, crackly torched sugar top",
+       "allergens": [
+        "dairy",
+        "egg"
+       ],
+       "diet": "",
+       "favourite": true,
+       "chef": false,
+       "soldOut": false,
+       "photo": "iced-cr-me-br-l-e-latte.jpg",
+       "mayContain": [
+        "egg"
+       ],
+       "id": "drinks-073"
+      },
+      {
+       "name": "Iced Hazelnut Foam Latte",
+       "price": "850",
+       "desc": "",
+       "allergens": [
+        "nuts",
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-074"
+      },
+      {
+       "name": "Pistachio Cold Foam Latte",
+       "price": "900",
+       "desc": "",
+       "allergens": [
+        "nuts",
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": true,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-075"
+      },
+      {
+       "name": "Spanish Latte",
+       "price": "550",
+       "desc": "",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-076"
+      },
+      {
+       "name": "Café au Lait",
+       "price": "600",
+       "desc": "",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-077"
+      }
+     ],
+     "compact": false
+    },
+    {
+     "title": "Smoothies",
+     "note": "",
+     "items": [
+      {
+       "name": "Strawberries & Cream",
+       "price": "950",
+       "desc": "Creamy strawberry and raspberry, oat milk, Greek yogurt, vanilla whey",
+       "allergens": [
+        "dairy",
+        "gluten"
+       ],
+       "diet": "",
+       "favourite": true,
+       "chef": true,
+       "soldOut": false,
+       "photo": "strawberries-cream.jpg",
+       "id": "drinks-078"
+      },
+      {
+       "name": "Toasted Pecan & Banana",
+       "price": "950",
+       "desc": "Toasted pecan, ripe banana, almond milk, Greek yogurt, vanilla whey",
+       "allergens": [
+        "nuts",
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-079"
+      },
+      {
+       "name": "Spiced Apple & Pear",
+       "price": "950",
+       "desc": "Spiced apple and pear, sweet dates, banana, almond milk",
+       "allergens": [
+        "nuts"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-080"
+      },
+      {
+       "name": "Mango, Ginger & Pineapple",
+       "price": "950",
+       "desc": "Tropical mango, pineapple and passion, zingy ginger, creamy yogurt",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-081"
+      }
+     ],
+     "compact": false
+    },
+    {
+     "title": "Teas by the Pot",
+     "note": "",
+     "items": [
+      {
+       "name": "Masala Chai",
+       "price": "650",
+       "desc": "",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "masala-chai.jpg",
+       "id": "drinks-082"
+      },
+      {
+       "name": "Green Tea",
+       "price": "600",
+       "desc": "",
+       "allergens": [],
+       "diet": "VG",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "photo": "green-tea.jpg",
+       "id": "drinks-083"
+      },
+      {
+       "name": "English Breakfast",
+       "price": "600",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-084"
+      },
+      {
+       "name": "Earl Grey",
+       "price": "600",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-085"
+      },
+      {
+       "name": "Moroccan Mint",
+       "price": "600",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-086"
+      }
+     ],
+     "compact": true
+    },
+    {
+     "title": "Coffees",
+     "note": "Add syrup 100 · make it iced 100 · add oat or almond milk 200",
+     "items": [
+      {
+       "name": "Mocha",
+       "price": "450",
+       "desc": "",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-087"
+      },
+      {
+       "name": "Espresso",
+       "price": "350",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-088"
+      },
+      {
+       "name": "Americano",
+       "price": "350",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-089"
+      },
+      {
+       "name": "Cappuccino",
+       "price": "400",
+       "desc": "",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-090"
+      },
+      {
+       "name": "Latte",
+       "price": "400",
+       "desc": "",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-091"
+      },
+      {
+       "name": "Flat White",
+       "price": "400",
+       "desc": "",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-092"
+      },
+      {
+       "name": "Macchiato",
+       "price": "350",
+       "desc": "",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-093"
+      },
+      {
+       "name": "Cortado",
+       "price": "400",
+       "desc": "",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-094"
+      }
+     ],
+     "compact": true
+    },
+    {
+     "title": "Gelato Shakes",
+     "note": "Artisanal gelato blended with milk",
+     "items": [
+      {
+       "name": "Vanilla Shake",
+       "price": "700",
+       "desc": "",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-095"
+      },
+      {
+       "name": "Chocolate Shake",
+       "price": "700",
+       "desc": "",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-096"
+      },
+      {
+       "name": "Coffee Shake",
+       "price": "700",
+       "desc": "",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-097"
+      },
+      {
+       "name": "Salted Caramel Shake",
+       "price": "700",
+       "desc": "",
+       "allergens": [
+        "dairy"
+       ],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-098"
+      }
+     ],
+     "compact": true
+    },
+    {
+     "title": "Fresh Juices",
+     "note": "",
+     "items": [
+      {
+       "name": "Orange Juice",
+       "price": "600",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-099"
+      },
+      {
+       "name": "Watermelon & Basil Juice",
+       "price": "450",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-100"
+      },
+      {
+       "name": "Pineapple Mint Juice",
+       "price": "450",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-101"
+      },
+      {
+       "name": "Grapefruit & Orange Juice",
+       "price": "550",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-102"
+      }
+     ],
+     "compact": true
+    },
+    {
+     "title": "Water",
+     "note": "",
+     "items": [
+      {
+       "name": "Sparkling Water",
+       "price": "350",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-103"
+      },
+      {
+       "name": "Still Water",
+       "price": "300",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-104"
+      }
+     ],
+     "compact": true
+    },
+    {
+     "title": "Infused Teas",
+     "note": "Make it iced",
+     "items": [
+      {
+       "name": "Lemon Ginger & Honey Tea",
+       "price": "750",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-105"
+      },
+      {
+       "name": "Mango Tea",
+       "price": "750",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-106"
+      },
+      {
+       "name": "Rose Tea",
+       "price": "750",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-107"
+      },
+      {
+       "name": "Purple Tea",
+       "price": "750",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-108"
+      },
+      {
+       "name": "Hibiscus Tea",
+       "price": "750",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-109"
+      },
+      {
+       "name": "Strawberry Tea",
+       "price": "750",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-110"
+      },
+      {
+       "name": "Magic Blue Tea",
+       "price": "750",
+       "desc": "",
+       "allergens": [],
+       "diet": "",
+       "favourite": false,
+       "chef": false,
+       "soldOut": false,
+       "id": "drinks-111"
+      }
+     ],
+     "compact": true
+    }
+   ]
+  }
+ ]
+}
