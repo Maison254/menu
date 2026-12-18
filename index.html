@@ -3,82 +3,189 @@
 <title>Maison · Café Pâtisserie Bistro</title>
 <link rel="icon" href="logo.png"><meta name="theme-color" content="#2b4278">
 <meta property="og:title" content="Maison · Café Pâtisserie Bistro">
-<meta name="claude:search" content="Front page for a café, pâtisserie and bistro: swipe through soft-focus photos of the dining room, open the menu, or see where to find us and how to get in touch.">
-<link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<meta name="claude:search" content="Website for a café, pâtisserie and bistro with its flower shop Fleur Paradis: a welcome that changes through the day, table and celebration requests, bouquets, candles and diffusers, and how to find the café.">
+<link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Parisienne&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light}*{box-sizing:border-box}[hidden]{display:none!important}
-html,body{margin:0;height:100%}body{font:15px/1.5 "DM Sans",sans-serif;background:#16213f;color:#fbf1e0}
-#home{position:relative;height:100%;overflow:hidden}
-#track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.s{flex:0 0 100%;min-width:0;height:100%;overflow:hidden;scroll-snap-align:start}
-.s img{width:100%;height:100%;object-fit:cover;filter:blur(3px);transform:scale(1.04);transition:filter .5s,transform .5s}
-.clear .s img{filter:none;transform:none}
-.shade{position:absolute;inset:0;background:linear-gradient(#0d152b59,#0d152b40 40%,#0d152bbf);pointer-events:none;transition:opacity .5s}
-.clear .shade{opacity:.25}
-.over{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;pointer-events:none;text-shadow:0 1px 12px #0009;transition:opacity .4s}
-.clear .over{opacity:0;visibility:hidden}
-.over img{width:104px;height:104px;border-radius:50%;box-shadow:0 4px 24px #0006}
-h1{font:400 46px/1.1 Cardo,serif;letter-spacing:.14em;margin:14px 0 4px;text-transform:uppercase}
-.k{font-size:11px;letter-spacing:.28em;text-transform:uppercase;margin:0}
-.lead{font:italic 17px Cardo,serif;margin:10px 0 24px}
-.btn{pointer-events:auto;display:block;width:220px;margin:5px 0;padding:12px;border-radius:99px;border:1px solid #e3c68d;color:#fbf1e0;text-decoration:none;font-weight:500;background:#16213f66;text-shadow:none}
-.btn.main{background:#fbf1e0;color:#2b4278;border-color:#fbf1e0}
-.ctl{position:absolute;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:0;right:0;display:flex;justify-content:center;align-items:center;gap:8px}
-button{font:13px "DM Sans",sans-serif;cursor:pointer;color:inherit;background:#16213f80;border:1px solid #fbf1e066;border-radius:99px;padding:6px 12px}
-.dot{width:8px;height:8px;padding:0}.dot[aria-current=true]{background:#e3c68d;border-color:#e3c68d}
-#find{min-height:100%;background:#fbf1e0;color:#2b4278;padding:18px 18px 40px}
-.col{max-width:520px;margin:auto;text-align:center}
-.col .logo{width:64px;height:64px;border-radius:50%}
-h2{font:400 28px Cardo,serif;margin:8px 0 2px}
-.card{background:#fffaf0;border:1px solid #be9b5f;border-radius:16px;padding:14px 16px;margin:12px 0}
-h3{font:500 11px "DM Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#7a5b20;margin:0 0 6px}
-.card p{margin:2px 0}
-.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
-.tabs a,.tabs span{display:inline-block;border:1px solid #be9b5f;border-radius:99px;padding:8px 14px;text-decoration:none;color:#2b4278;font-size:14px}
-.tabs span{opacity:.55;border-style:dashed}
-.back{display:inline-block;margin-top:8px;color:#2b4278}
-.status{margin:14px 0 0;font-size:12px;letter-spacing:.08em;display:flex;align-items:center;gap:7px}
-.status i{width:8px;height:8px;border-radius:50%;background:#e3c68d}.status.on i{background:#8fd19e}
-.more{pointer-events:auto;margin-top:10px;font-size:13px;color:#fbf1e0;text-underline-offset:4px}
-.over>*{animation:rise .7s ease both}.over>:nth-child(n+3){animation-delay:.12s}.over>:nth-child(n+6){animation-delay:.24s}
-@keyframes rise{from{transform:translateY(10px)}to{transform:none}}
-@media (max-height:600px){.over img{width:72px;height:72px}h1{font-size:34px}.lead{margin:6px 0 12px}}
-@media (prefers-reduced-motion:reduce){.over>*{animation:none}}
+:root{--bg:#fbf1e0;--card:#fffaf0;--ink:#2b4278;--gold:#7a5b20;--line:#be9b5f;--mute:#555f78;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "DM Sans",sans-serif}
+a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #b8862f;outline-offset:2px}
+h1,h2,h3{font-family:Cardo,serif;font-weight:400;margin:0}.script{font-family:Parisienne,Cardo,cursive}
+.btn{display:block;width:100%;max-width:280px;margin:8px auto;padding:12px 18px;border-radius:99px;border:1px solid var(--line);background:var(--card);text-align:center;text-decoration:none;font-weight:500}
+.btn.main{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.wrap{max-width:600px;margin:auto;padding:0 16px 48px;text-align:center}
+/* door */
+#door{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;background:#2f4a7a;border:0;padding:0;width:100%;color:#fbf1e0;overflow:hidden}
+#door .awn,.awn{display:block;height:44px;width:100%;flex:none;background:repeating-linear-gradient(90deg,#6e96c8 0 36px,#fffaf0 36px 72px);-webkit-mask:radial-gradient(18px 16px at 50% 26px,#000 98%,#0000) 0 0/36px 100% repeat-x,linear-gradient(#000 0 0) top/100% 27px no-repeat;mask:radial-gradient(18px 16px at 50% 26px,#000 98%,#0000) 0 0/36px 100% repeat-x,linear-gradient(#000 0 0) top/100% 27px no-repeat}
+.doors{flex:1;display:flex;width:min(100% - 36px,420px);margin:10px auto 24px;border:6px solid #e3c68d;border-bottom:0;border-radius:220px 220px 0 0;overflow:hidden;perspective:900px;position:relative;background:#f6d99a}
+.leaf{flex:1;background:#24406e;border:1px solid #e3c68d;position:relative;transition:transform .9s ease;display:block}
+.leaf::before{content:"";position:absolute;inset:18% 14% 30%;border:2px solid #e3c68d;border-radius:99px 99px 4px 4px;background:linear-gradient(160deg,#fbe7b8,#c9a96a)}
+.leaf::after{content:"";position:absolute;top:58%;width:10px;height:44px;border-radius:9px;background:#e3c68d}
+.leaf.l{transform-origin:left}.leaf.l::after{right:9px}.leaf.r{transform-origin:right}.leaf.r::after{left:9px}
+.open .leaf.l{transform:rotateY(-95deg)}.open .leaf.r{transform:rotateY(95deg)}
+#door b{font:400 34px Cardo,serif;letter-spacing:.18em;margin-top:6px}#door i{font:400 24px Parisienne,cursive;margin-bottom:14px}
+/* home */
+#hero{position:relative;height:100svh;min-height:560px;overflow:hidden;color:#fbf1e0;background:#16213f}
+#hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s;filter:blur(2px);transform:scale(1.04)}
+#hero .bg.on{opacity:1}#hero.clear .bg{filter:none;transform:none}#hero.clear .over{opacity:0;visibility:hidden}
+#hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d152b66,#0d152b59 45%,#0d152bd9);pointer-events:none}
+#hero.clear::after{opacity:.2}
+.over{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px 16px 60px;text-shadow:0 1px 12px #000a;transition:.4s}
+.over img{width:88px;height:88px;border-radius:50%}
+.over h1{font-size:40px;letter-spacing:.16em;text-transform:uppercase;margin-top:8px}
+.kick{font-size:11px;letter-spacing:.26em;text-transform:uppercase;margin:0}
+#greet{font-size:30px;margin:8px 0 10px}
+.over .btn{margin:4px auto;background:#16213f80;color:#fbf1e0;border-color:#e3c68d;text-shadow:none}
+.over .btn.main{background:#fbf1e0;color:#2b4278}
+.ctl{position:absolute;z-index:2;bottom:14px;left:0;right:0;display:flex;justify-content:center;gap:10px}
+.ctl button{background:#16213fb3;color:#fbf1e0;border:1px solid #fbf1e066;border-radius:99px;padding:6px 14px;font-size:13px}
+.status{font-size:12px;margin:8px 0 0}.status i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#e3c68d;margin-right:6px}.status.on i{background:#8fd19e}
+/* board */
+.board{background:#24342f;color:#f5efe0;border:8px solid #9a774a;border-radius:10px;padding:18px 16px;margin:22px 0;box-shadow:0 8px 24px #0003}
+.board h2{font-family:Parisienne,cursive;font-size:32px;color:#f3d79a}
+.board dt{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;opacity:.75;margin-top:12px}
+.board dd{margin:2px 0;font:italic 19px Cardo,serif}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:120px 120px 14px 14px;overflow:hidden;padding:0 0 10px;text-align:center}
+.tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:8px}.tile b{display:block;font:400 18px Cardo,serif}.tile span{font-size:12px;color:var(--mute);display:block;padding:0 8px}
+/* pages */
+.topbar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:9px 14px;font-size:14px}
+.topbar a{text-decoration:none;font-weight:500}
+.title{font-size:34px;margin:18px 0 0}.title.script{font-family:Parisienne,cursive;font-size:42px}
+h2.sec{font-size:23px;margin:32px 0 8px;border-block:3px double #a3ab78;padding:7px 0}
+.lead{font:italic 17px Cardo,serif;color:var(--mute);margin:6px 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0}
+.card h3{font-size:19px}.card p{margin:5px 0}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pick{border:2px solid transparent;background:var(--card);border-radius:14px;padding:0 0 8px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.pick img{display:block;width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:6px}.pick b{display:block;font:400 17px Cardo,serif}.pick span{display:block;font-size:12px;color:var(--mute);padding:0 6px}
+.pick[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 3px var(--ink)}
+.pick[aria-pressed=true] b::after{content:" ✓"}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:8px 0}
+.chips button{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:9px 14px;font-size:14px}
+.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+label{display:block;text-align:left;font-size:13px;color:var(--mute);margin:10px 0}
+input,select,textarea{display:block;width:100%;margin-top:4px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:16px}
+.note{font-size:13px;color:var(--mute)}
+#fleurs{background:var(--bg) radial-gradient(#6e96c826 1.5px,transparent 2px) 0 0/22px 22px}
+#fleurs .hero,.wide{width:100%;border-radius:200px 200px 16px 16px;border:1px solid var(--line);display:block;margin:12px 0}
+.strip{width:100%;border-radius:12px;display:block}
+.soft{background:#f3e2df;border-color:#c98d93}
+footer{margin-top:30px;font-size:13px;color:var(--mute)}
+@media (max-height:640px){.over img{display:none}.over h1{font-size:30px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
 </style></head><body>
-<main id="home"><div id="track" aria-label="Photos of Maison, swipe to see more"><div class="s"><img src="space-1.jpg" alt="Blue velvet booths and marble tables"></div><div class="s"><img src="space-2.jpg" alt="Arched bookshelves and flowers"></div><div class="s"><img src="space-3.jpg" alt="Library corner under a blue lamp"></div><div class="s"><img src="space-4.jpg" alt="Striped bench by the window"></div></div><div class="shade"></div>
-<div class="over"><img src="logo.png" alt=""><h1>Maison</h1><p class="k">Café · Pâtisserie · Bistro</p><p class="lead">Bienvenue, take your time.</p>
-<a class="btn main" href="menu.html">Explore the menu</a><a class="btn" href="#find">Find us</a><a class="more" id="reserve" target="_blank" rel="noopener">Reserve a table</a><p class="status" id="status" hidden></p></div>
-<div class="ctl"><span id="dots"></span><button id="see" type="button" aria-pressed="false">See the space</button></div></main>
-<section id="find" hidden><div class="col"><img class="logo" src="logo.png" alt="Maison"><h2>Where to find us</h2>
-<div class="card"><h3>Address</h3><p>The Convex, Riverside Lane<br>Ground Floor</p><p class="tabs" style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Convex+Riverside+Lane+Nairobi" target="_blank" rel="noopener">Open in Google Maps</a></p></div>
-<div class="card"><h3>Opening hours</h3><div id="hours"></div></div>
-<div class="card"><h3>Reservations</h3><div class="tabs" id="book"></div></div>
-<div class="card"><h3>Get in touch</h3><div class="tabs" id="touch"></div><p style="margin-top:8px">0710 270 703</p></div>
-<div class="card"><h3>Follow us</h3><div class="tabs" id="social"></div></div>
-<a class="back" href="#home">← Back</a></div></section>
+
+<button id="door" type="button" hidden><span class="awn"></span><b>MAISON</b><i>Poussez la porte… tap to step inside</i><span class="doors"><span class="leaf l"></span><span class="leaf r"></span></span></button>
+
+<main id="home" class="view">
+<div id="hero"><img class="bg" data-t="0" src="hm-morning.jpg" alt="Velvet booth, library arches and lilies"><img class="bg" data-t="1" src="hm-noon.jpg" alt="Lilies beneath croissant lamps"><img class="bg" data-t="2" src="hm-golden.jpg" alt="Flowers and chandelier behind brass arches"><img class="bg" data-t="3" src="hm-evening.jpg" alt="Glowing croissant lamps over the pastry counter">
+<div class="over"><img src="logo.png" alt=""><h1>Maison</h1><p class="kick">Café · Pâtisserie · Bistro</p><p id="greet" class="script">Bienvenue</p>
+<a class="btn main menulink" href="menu.html">Explore the menu</a><a class="btn" href="#fleurs">Fleur ⚜ Paradis</a><a class="btn" href="#table">Choose your table</a><a class="btn" href="#find">Find us</a><p class="status" id="status"></p></div>
+<div class="ctl"><button type="button" id="see" aria-pressed="false">See the space</button><button type="button" id="next">Change the light</button></div></div>
+<div class="wrap">
+<p class="note" id="rain" hidden>☔ It's a rainy one. A hot chocolate and a corner seat are calling.</p>
+<div class="board"><h2>Aujourd'hui</h2><dl><dt id="bl">Le plat du jour</dt><dd id="bdish">Ask your server</dd><dt>Fresh at Fleur Paradis</dt><dd id="bbloom">Ask our florist</dd><dt>The mood</dt><dd id="bmood"></dd></dl></div>
+<div class="tiles">
+<a class="tile" href="#celebrate"><img src="fp-stem.jpg" alt="" style="object-position:top"><b>Celebrate with us</b><span>Birthdays, proposals, just because</span></a>
+<a class="tile" href="#fleurs"><img src="fp-blush.jpg" alt=""><b>Say it with flowers</b><span>Pick a feeling</span></a>
+<a class="tile" href="#table"><img src="tb-library.jpg" alt=""><b>Your favourite corner</b><span>Ask for it by name</span></a>
+<a class="tile menulink" href="menu.html"><img src="tb-counter.jpg" alt=""><b>Stories on a plate</b><span>Tap "Its story" on French classics</span></a></div>
+<footer>⚜ Maison · The Convex, Riverside Lane · 8:00 am – 10:00 pm</footer></div></main>
+
+<section id="table" class="view" hidden><nav class="topbar"><a href="#home">← Maison</a><a href="#celebrate">Celebrate →</a></nav><div class="wrap">
+<h1 class="title script">Choose your table</h1><p class="lead">Where would you like to linger?</p>
+<div class="pics" id="spots"></div>
+<form class="req" data-kind="table"><label>Date<input type="date" name="date" required></label><label>Time<input type="time" name="time" min="08:00" max="21:30" required></label><label>Guests<input type="number" name="guests" min="1" max="30" value="2" required></label><label>Your name<input name="who" autocomplete="name" required></label>
+<p class="chips"><button type="button" data-add="Flowers from Fleur Paradis waiting at the table" aria-pressed="false">💐 Flowers waiting at your table</button></p>
+<button class="btn main">Send on WhatsApp</button><p class="note">This is a request. Your seat is a preference, and our team will confirm on WhatsApp.</p></form></div></section>
+
+<section id="celebrate" class="view" hidden><nav class="topbar"><a href="#home">← Maison</a><a href="#fleurs">Fleur Paradis →</a></nav><div class="wrap">
+<h1 class="title script">Celebrate with us</h1><p class="lead">Tell us the moment. We'll help you set the scene.</p>
+<div class="pics" id="packs"></div>
+<form class="req" data-kind="celebration"><div class="chips" aria-label="Add a touch"><button type="button" data-add="Bouquet" aria-pressed="false">💐 Bouquet</button><button type="button" data-add="Candles" aria-pressed="false">🕯 Candles</button><button type="button" data-add="Dessert surprise" aria-pressed="false">🍰 Dessert surprise</button><button type="button" data-add="Card with my message" aria-pressed="false">✉ Card</button></div>
+<label>Date<input type="date" name="date" required></label><label>Time<input type="time" name="time" min="08:00" max="21:30" required></label><label>Guests<input type="number" name="guests" min="1" max="60" value="2" required></label><label>Your name<input name="who" autocomplete="name" required></label><label>Anything we should know, or your card message<textarea name="msg" rows="3"></textarea></label>
+<button class="btn main">Send on WhatsApp</button><p class="note">Our team will confirm what's possible and the price.</p></form></div></section>
+
+<section id="fleurs" class="view" hidden><nav class="topbar"><a href="#home">← Maison</a><a href="#celebrate">Celebrate →</a></nav><div class="wrap">
+<span class="awn" aria-hidden="true" style="margin-top:8px"></span>
+<h1 class="title script">Fleur ⚜ Paradis</h1><p class="kick">The flower shop at Maison</p><p class="lead">Come for coffee, leave with flowers.</p>
+<img class="hero" src="fp-hero.jpg" alt="Fresh lilies, daisies and chrysanthemums on the Fleur Paradis counter">
+<div class="chips"><button type="button" data-go="f-bouquets">Bouquets</button><button type="button" data-go="f-say">Say it with flowers</button><button type="button" data-go="f-home">Candles &amp; diffusers</button><button type="button" data-go="f-more">Coffee &amp; blooms</button></div>
+<div class="card"><h3>This week's blooms</h3><p id="blooms"></p></div>
+<h2 class="sec" id="f-bouquets">Les Bouquets</h2><p class="note">Tap "Order" and we'll confirm price, availability and pick-up or delivery.</p><div class="pics" id="bouquets"></div>
+<h2 class="sec" id="f-say">Say it with flowers</h2><p class="lead">What would you like to say?</p><div class="chips" id="feel"></div>
+<div id="said" class="card soft" hidden><img class="strip" id="saidimg" alt=""><h3 id="saidname"></h3><p id="saidline"></p><label>Your gift card note<textarea id="giftnote" rows="3" placeholder="Write it from the heart"></textarea></label><label>Who is it for?<input id="giftfor"></label><a class="btn main" id="saidgo" target="_blank" rel="noopener">Order on WhatsApp</a></div>
+<h2 class="sec" id="f-home">Take Paris home</h2>
+<div class="card"><img class="strip" src="fp-candles.jpg" alt="Pillar candles and brass holders on the shop shelf"><h3>Les Bougies · Candles</h3><p>A soft glow for your own dinner table.</p><a class="btn wa" data-msg="I'd like to ask about your candles.">Ask about candles</a></div>
+<div class="card"><img class="strip" src="fp-scented.jpg" alt="Fragranced pillar candles and floral vases"><h3>Scented candles</h3><p>Fragrance that lingers after the flame.</p><a class="btn wa" data-msg="Which scented candles do you have?">Which scents are in?</a></div>
+<div class="card"><img class="strip" src="fp-diffuser.jpg" alt="Reed diffuser on a stack of books" style="max-height:320px;object-fit:cover"><h3>Les Diffuseurs · Diffusers</h3><p>Let a room greet you beautifully.</p><a class="btn wa" data-msg="I'd like to ask about your diffusers.">Ask about diffusers</a></div>
+<h2 class="sec" id="f-more">Flowers meet the menu</h2>
+<div class="card"><h3>Coffee &amp; blooms</h3><p>Order your bouquet, then enjoy a coffee while our florist wraps it.</p><a class="btn menulink" href="menu.html">See the drinks</a></div>
+<div class="card"><h3>Flowers at your table</h3><p>Arrive to a bouquet already waiting.</p><a class="btn" href="#table">Choose your table</a></div>
+<div class="card"><h3>Date &amp; celebration packages</h3><p>Dinner, dessert and flowers, planned as one.</p><a class="btn" href="#celebrate">Plan it</a></div>
+<div class="card"><h3>Flowers &amp; brunch workshops</h3><p>Fancy learning to arrange your own, with brunch? Tell us you're interested.</p><a class="btn wa" data-msg="I'm interested in a flower workshop with brunch.">I'm interested</a></div>
+</div></section>
+
+<section id="find" class="view" hidden><nav class="topbar"><a href="#home">← Maison</a><a href="#table">Choose your table →</a></nav><div class="wrap"><h1 class="title">Where to find us</h1>
+<div class="card"><h3>Address</h3><p>The Convex, Riverside Lane<br>Ground Floor</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=The+Convex+Riverside+Lane+Nairobi" target="_blank" rel="noopener">Open in Google Maps</a></div>
+<div class="card"><h3>Opening hours</h3><p>Every day<br>8:00 am – 10:00 pm</p></div>
+<div class="card"><h3>Reservations</h3><a class="btn main" href="https://claude.ai/artifact/2CSBAVuM4FfHtyUs73e72f" target="_blank" rel="noopener">Reserve a table</a></div>
+<div class="card"><h3>Get in touch</h3><a class="btn" href="https://wa.me/254710270703" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="tel:0710270703">Call 0710 270 703</a></div>
+<div class="card"><h3>Follow us</h3><a class="btn" href="https://www.instagram.com/maison_du_cafe.ke" target="_blank" rel="noopener">Instagram</a><a class="btn" href="https://www.tiktok.com/@maison_du_cafe.ke" target="_blank" rel="noopener">TikTok</a></div></div></section>
+
+<script src="config.js"></script>
 <script>
-/* Fill these in; empty ones show as "soon" */
-const INFO={hours:['Every day','8:00 am – 10:00 pm'],whatsapp:'254710270703',phone:'0710270703',booking:'https://claude.ai/artifact/2CSBAVuM4FfHtyUs73e72f',instagram:'https://www.instagram.com/maison_du_cafe.ke',tiktok:'https://www.tiktok.com/@maison_du_cafe.ke'};
-const id=x=>document.getElementById(x);
-function tab(box,label,url,text){const e=document.createElement(url?'a':'span');e.textContent=url?(text||label):label+' · soon';if(url){e.href=url;e.target='_blank';e.rel='noopener'}id(box).append(e)}
-const wa=INFO.whatsapp.replace(/\D/g,'');
-tab('book','Reserve a table',INFO.booking||(wa&&'https://wa.me/'+wa+'?text='+encodeURIComponent('Bonjour Maison, I would like to reserve a table for ')));
-tab('touch','WhatsApp',wa&&'https://wa.me/'+wa);
-tab('touch','Call',INFO.phone&&'tel:'+INFO.phone);
-tab('social','Instagram',INFO.instagram);tab('social','TikTok',INFO.tiktok);
-for(const h of INFO.hours.length?INFO.hours:['Coming soon']){const p=document.createElement('p');p.textContent=h;id('hours').append(p)}
-id('reserve').href=INFO.booking;
-function status(){try{const h=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Nairobi',hour:'2-digit',hourCycle:'h23'}).format(new Date()),open=+h>=8&&+h<22,s=id('status');s.hidden=false;s.className='status'+(open?' on':'');s.textContent='';s.append(document.createElement('i'),open?'Open now · until 10:00 pm':'Closed · opens 8:00 am')}catch(e){}}
-status();setInterval(status,60000);
-const t=id('track'),n=t.children.length;
-const go=i=>t.scrollTo({left:i*t.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
-const at=()=>Math.round(t.scrollLeft/(t.clientWidth||1));
-for(let i=0;i<n;i++){const b=document.createElement('button');b.type='button';b.className='dot';b.setAttribute('aria-label','Photo '+(i+1));b.onclick=()=>go(i);id('dots').append(b,' ')}
-const mark=()=>[...id('dots').querySelectorAll('button')].forEach((b,i)=>b.setAttribute('aria-current',i===at()));
-t.addEventListener('scroll',mark,{passive:true});mark();
-id('see').onclick=e=>{const on=id('home').classList.toggle('clear');e.target.textContent=on?'Back to welcome':'See the space';e.target.setAttribute('aria-pressed',on)};
-addEventListener('keydown',e=>{if(e.key==='ArrowRight')go((at()+1)%n);if(e.key==='ArrowLeft')go((at()+n-1)%n)});
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const auto=setInterval(()=>{if(!id('home').hidden&&!document.hidden)go((at()+1)%n)},6000);['pointerdown','wheel','keydown'].forEach(e=>addEventListener(e,()=>clearInterval(auto),{once:true}))}
-function route(){const f=location.hash==='#find';id('find').hidden=!f;id('home').hidden=f;scrollTo(0,0)}
+const id=x=>document.getElementById(x),$=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const WA=m=>'https://wa.me/254710270703?text='+encodeURIComponent('Bonjour Maison! '+m);
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const nairobi=()=>Number(new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Nairobi',hour:'2-digit',hourCycle:'h23'}).format(new Date()));
+const q=new URLSearchParams(location.search).get('hour'),hour=q?Number(q):nairobi();
+const slot=hour<12?0:hour<17?1:hour<19?2:3;
+const MOOD=['Slow mornings, warm pastry','Long lunches, good company','Golden hour, something sparkling','Candlelight and slow-braised comfort'];
+const GREET=['Bonjour','Bon appétit','Santé','Bonsoir'],KEY=['matin','light','apero','dark'];
+let look=slot;const light=n=>{look=n;document.querySelectorAll('#hero .bg').forEach(i=>i.classList.toggle('on',+i.dataset.t===n))};light(slot);
+id('greet').textContent=GREET[slot];id('bmood').textContent=MOOD[slot];if(slot===2)id('bl').textContent='Le verre du moment';
+id('next').onclick=()=>light((look+1)%4);
+id('see').onclick=e=>{const on=id('hero').classList.toggle('clear');e.target.textContent=on?'Back to welcome':'See the space';e.target.setAttribute('aria-pressed',on)};
+function status(){const h=nairobi(),open=h>=8&&h<22,s=id('status');s.className='status'+(open?' on':'');s.textContent='';s.append($('i'),open?'Open now · until 10:00 pm':'Closed · opens 8:00 am')}status();setInterval(status,60000);
+// door: once per visit, only on the welcome page
+let seen=false;try{seen=sessionStorage.getItem('maison-door')}catch(e){}
+if(!seen&&!still&&(!location.hash||location.hash==='#home')){const d=id('door');d.hidden=false;d.onclick=()=>{d.classList.add('open');try{sessionStorage.setItem('maison-door',1)}catch(e){}setTimeout(()=>d.hidden=true,850)}}
+// pages
+function route(){const h=location.hash.slice(1),v=['table','celebrate','fleurs','find'].includes(h)?h:'home';document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!==v);scrollTo({top:0,behavior:'instant'})}
 addEventListener('hashchange',route);route();
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>id(b.dataset.go).scrollIntoView());
+document.querySelectorAll('.wa').forEach(a=>{a.href=WA(a.dataset.msg);a.target='_blank';a.rel='noopener'});
+// pickers
+const choice={table:'No preference',celebration:''};
+function picks(box,kind,items){for(const[name,line,img]of items){const b=$('button','pick'),i=$('img');b.type='button';i.src=img;if(img==='fp-stem.jpg')i.style.objectPosition='top';i.alt='';b.append(i,$('b','',name),$('span','',line));b.setAttribute('aria-pressed','false');
+ b.onclick=()=>{const was=b.getAttribute('aria-pressed')==='true';id(box).querySelectorAll('.pick').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed',!was);choice[kind]=was?(kind==='table'?'No preference':''):name};id(box).append(b)}}
+picks('spots','table',[['Velvet booth','Curved and cosy','tb-booth.jpg'],['Library nook','Books and quiet','tb-library.jpg'],['By the glass','Light and flowers','tb-window.jpg'],['Croissant lamps','Near the pastry','tb-counter.jpg']]);
+picks('packs','celebration',[['Joyeux anniversaire','Birthdays','fp-fete.jpg'],['Toujours','Anniversaries','fp-rouge.jpg'],['La demande','Proposals','fp-stem.jpg'],['Juste parce que','Just because','fp-soleil.jpg']]);
+document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true'));
+const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Nairobi'}).format(new Date());
+document.querySelectorAll('form.req').forEach(f=>{f.date.min=today;f.onsubmit=e=>{e.preventDefault();const k=f.dataset.kind,add=[...f.querySelectorAll('[data-add][aria-pressed=true]')].map(b=>b.dataset.add);
+ const t=[k==='table'?"I'd like to reserve a table.":"I'd like to celebrate with you.",k==='table'?'Seat preference: '+choice.table:'Occasion: '+(choice.celebration||'To be discussed'),'Date: '+f.date.value,'Time: '+f.time.value,'Guests: '+f.guests.value,'Name: '+f.who.value,add.length?'Please add: '+add.join(', '):'',f.msg&&f.msg.value?'Note: '+f.msg.value:''].filter(Boolean).join('\n');
+ const u=WA(t);if(!window.open(u,'_blank','noopener'))location.href=u}});
+// flower shop
+const B=[['Rose Poudrée','Soft pinks','fp-blush.jpg'],['Jardin de Paris','Cream and plum','fp-jardin.jpg'],['Nuage',"A cloud of baby's breath",'fp-nuage.jpg'],['Soleil','Sunny yellows','fp-soleil.jpg'],['La Fête','Bright and joyful','fp-fete.jpg'],['Rouge Velours','Deep red with a lily','fp-rouge.jpg']];
+for(const[name,line,img]of B){const c=$('div','pick'),i=$('img'),a=$('a','btn','Order');i.src=img;i.alt=name+' flowers';a.href=WA("I'd like to order the "+name+' bouquet from Fleur Paradis. Price and availability, please?');a.target='_blank';a.rel='noopener';a.style.width='84%';c.append(i,$('b','',name),$('span','',line),a);id('bouquets').append(c)}
+const FEEL=[['I love you',5,'Deep red says what words fumble.'],['Thank you',3,'Sunshine for someone who showed up.'],['I\'m sorry',2,'Gentle, honest and quiet.'],['Congratulations',4,'Colour for a big moment.'],['Thinking of you',0,'A soft hello from afar.'],['Just because',1,'The best reason of all.']];
+for(const[name,n,line]of FEEL){const b=$('button','',name);b.type='button';b.setAttribute('aria-pressed','false');b.onclick=()=>{id('feel').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const f=B[n];id('said').hidden=false;id('saidimg').src=f[2];id('saidimg').alt=f[0];id('saidname').textContent=f[0];id('saidline').textContent=line;id('said').dataset.f=name+'|'+f[0];gift();id('said').scrollIntoView({block:'nearest'})};id('feel').append(b)}
+function gift(){const[feel,name]=(id('said').dataset.f||'|').split('|'),note=id('giftnote').value.trim(),to=id('giftfor').value.trim();id('saidgo').href=WA('I want to say "'+feel+'" with the '+name+' bouquet from Fleur Paradis.'+(to?'\nFor: '+to:'')+(note?'\nCard note: '+note:''))}
+id('giftnote').oninput=id('giftfor').oninput=gift;
+// board and blooms: names come from menu.json and, if connected, the Google Sheet (rows with ID bloom-1, bloom-2 ...)
+let blooms=['Lilies','Chrysanthemums','Carnations',"Baby's breath"];
+const showBlooms=()=>{const t=blooms.join(' · ')||'Ask our florist';id('blooms').textContent=t;id('bbloom').textContent=blooms.slice(0,3).join(' · ')||'Ask our florist'};showBlooms();
+function csv(t){const rows=[[]];let c='',z=false;for(let i=0;i<t.length;i++){const x=t[i];if(z){if(x==='"'){if(t[i+1]==='"'){c+='"';i++}else z=false}else c+=x}else if(x==='"')z=true;else if(x===','){rows.at(-1).push(c);c=''}else if(x==='\n'){rows.at(-1).push(c);c='';rows.push([])}else if(x!=='\r')c+=x}rows.at(-1).push(c);return rows}
+(async()=>{let rows=[];try{if(window.SHEET_CSV){const r=await fetch(window.SHEET_CSV,{cache:'no-store'});if(r.ok)rows=csv(await r.text())}}catch(e){}
+ const H=(rows[0]||[]).map(x=>x.trim().toLowerCase()),col=(r,n)=>(r[H.indexOf(n)]||'').trim(),gone=r=>['yes','y','true','1'].includes(col(r,'sold out').toLowerCase());
+ const fresh=rows.slice(1).filter(r=>/^bloom-/i.test(col(r,'id')));if(fresh.length){blooms=fresh.filter(r=>!gone(r)&&col(r,'name')).map(r=>col(r,'name'));showBlooms()}
+ try{const d=await(await fetch('menu.json',{cache:'no-cache'})).json(),names=(d.specials||{})[KEY[slot]]||[];
+  const all=d.menus.flatMap(m=>m.sections.flatMap(s=>s.items));
+  for(const n of names){const i=all.find(x=>x.name===n);if(!i)continue;const r=rows.find(r=>col(r,'id')===i.id);if(r?gone(r):i.soldOut)continue;id('bdish').textContent=(r&&col(r,'name'))||n;break}}catch(e){}})();
+// rainy day
+fetch('https://api.open-meteo.com/v1/forecast?latitude=-1.27&longitude=36.79&current=precipitation').then(r=>r.json()).then(w=>{if(w.current.precipitation>0)id('rain').hidden=false}).catch(()=>{});
 </script></body></html>

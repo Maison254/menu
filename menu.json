@@ -78,7 +78,8 @@
        "chef": false,
        "soldOut": false,
        "photo": "foresti-re.jpg",
-       "id": "breakfast-004"
+       "id": "breakfast-004",
+       "story": "Forestière means 'from the forester': mushrooms, as if gathered on an early walk through the woods."
       },
       {
        "name": "Belgian",
@@ -305,7 +306,8 @@
        "chef": false,
        "soldOut": false,
        "photo": "caramelised-brioche-toast.jpg",
-       "id": "breakfast-016"
+       "id": "breakfast-016",
+       "story": "'Let them eat brioche!' Marie Antoinette probably never said it, but we are very happy to let you eat it anyway."
       },
       {
        "name": "Coffee & Cinnamon Toast",
@@ -374,7 +376,8 @@
        "chef": false,
        "soldOut": false,
        "photo": "lime-cr-pes.jpg",
-       "id": "breakfast-020"
+       "id": "breakfast-020",
+       "story": "Crêpes come from Brittany. At Candlemas, the French flip one while holding a coin, hoping for a year of good fortune. Make a wish."
       },
       {
        "name": "Banana & Date Pancakes",
@@ -436,7 +439,8 @@
        "mayContain": [
         "mustard"
        ],
-       "id": "lunch-023"
+       "id": "lunch-023",
+       "story": "A Parisian bistro rite: fine beef served raw, seasoned with care. For the curious and the confident."
       },
       {
        "name": "Tuna Carpaccio",
@@ -550,7 +554,8 @@
        "chef": true,
        "soldOut": false,
        "photo": "spicy-baked-camembert.jpg",
-       "id": "lunch-029"
+       "id": "lunch-029",
+       "story": "Camembert comes from Normandy, where legend credits a farmer, Marie Harel, with its secret in 1791. Baked until molten, it is best shared."
       },
       {
        "name": "Sweet Baked Camembert",
@@ -612,7 +617,8 @@
        "chef": false,
        "soldOut": false,
        "photo": "salmon-rillettes.jpg",
-       "id": "lunch-033"
+       "id": "lunch-033",
+       "story": "Rillettes began in the Loire Valley as a slow-cooked way to make good food last. This is the lighter, seaside cousin, made for spreading and sharing."
       },
       {
        "name": "Pistachio & Olive Tapenade",
@@ -631,7 +637,8 @@
        "mayContain": [
         "fish"
        ],
-       "id": "lunch-034"
+       "id": "lunch-034",
+       "story": "Tapenade takes its name from tapeno, the Provençal word for capers. It has long been the south's way of saying: sit, share, stay a while."
       },
       {
        "name": "Whipped Ricotta & Tomato",
@@ -668,7 +675,8 @@
        "chef": false,
        "soldOut": false,
        "photo": "croque-monsieur.jpg",
-       "id": "lunch-036"
+       "id": "lunch-036",
+       "story": "Paris cafés were serving it by about 1910. Its name comes from croquer, to crunch: a humble ham and cheese sandwich that learned to dress for dinner with béchamel."
       },
       {
        "name": "Croque Madame",
@@ -684,7 +692,8 @@
        "chef": true,
        "soldOut": false,
        "photo": "croque-madame.jpg",
-       "id": "lunch-037"
+       "id": "lunch-037",
+       "story": "Monsieur's elegant partner. Crown a croque with a fried egg and it becomes madame, the egg, so the story goes, resembling a lady's hat."
       },
       {
        "name": "Fresh Tuna Niçoise Toast",
@@ -703,7 +712,8 @@
        "mayContain": [
         "mustard"
        ],
-       "id": "lunch-038"
+       "id": "lunch-038",
+       "story": "A postcard from Nice, where market stalls meet the sea and lunch tastes of sunshine, olives and summer."
       },
       {
        "name": "Spicy Honey Mustard Chicken",
@@ -795,7 +805,8 @@
        "mayContain": [
         "mustard"
        ],
-       "id": "lunch-043"
+       "id": "lunch-043",
+       "story": "The great equaliser of the French bistro. Students, poets and ministers have all leaned over the same plate: a good steak, hot frites and nowhere to rush to."
       },
       {
        "name": "Beef Bourguignon",
@@ -814,7 +825,8 @@
        "mayContain": [
         "sulphites"
        ],
-       "id": "lunch-044"
+       "id": "lunch-044",
+       "story": "Born in the farmhouses of Burgundy, where patience turned tougher cuts into something tender and rich. The classic is braised in red wine; ask your server about our recipe."
       },
       {
        "name": "Provençal Prawns",
@@ -829,7 +841,8 @@
        "chef": false,
        "soldOut": false,
        "photo": "proven-al-prawns.jpg",
-       "id": "lunch-045"
+       "id": "lunch-045",
+       "story": "Provence cooks with its garden: tomatoes, garlic and herbs, warmed by southern sun. Close your eyes for a moment on the Riviera road."
       },
       {
        "name": "Dijon Mustard Chicken",
@@ -860,7 +873,8 @@
        "chef": false,
        "soldOut": false,
        "photo": "sole-meuni-re.jpg",
-       "id": "lunch-047"
+       "id": "lunch-047",
+       "story": "À la meunière means 'the miller's wife's way': lightly floured, then kissed with butter and lemon. In Rouen in 1948, this dish helped Julia Child fall in love with French cooking."
       },
       {
        "name": "Vierge Snapper",
@@ -1755,5 +1769,33 @@
     }
    ]
   }
- ]
+ ],
+ "specials": {
+  "matin": [
+   "Poached Pear Pancakes",
+   "French Omelette"
+  ],
+  "light": [
+   "Croque Madame",
+   "Croque Monsieur"
+  ],
+  "apero": [
+   "Framboise Spritz",
+   "Bleu et Violet"
+  ],
+  "dark": [
+   "Beef Bourguignon",
+   "Steak Frites"
+  ]
+ },
+ "pairings": {
+  "Maison Breakfast": "Orange Juice",
+  "Smoked Salmon": "Grapefruit & Orange Juice",
+  "Poached Pear Pancakes": "Café au Lait",
+  "Croque Monsieur": "Classic Lemonade",
+  "Steak Frites": "Bleu et Violet",
+  "Beef Bourguignon": "Hibiscus et Gingembre",
+  "Sole Meunière": "Pamplemousse",
+  "Spicy Baked Camembert": "Framboise Spritz"
+ }
 }
