@@ -1,10 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Maison · Café Pâtisserie Bistro</title>
-<link rel="icon" href="logo.png"><meta name="description" content="Maison is a café, pâtisserie and bistro at The Convex, Riverside Lane, Nairobi, with the Fleur Paradis flower shop. Open every day, 8:00 am to 10:00 pm.">
-<meta property="og:type" content="restaurant"><meta property="og:description" content="Café, pâtisserie, bistro and flowers at The Convex, Riverside Lane, Nairobi."><meta property="og:image" content="hm-noon.jpg"><meta name="twitter:card" content="summary_large_image">
-<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-title" content="Maison">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CafeOrCoffeeShop", "name": "Maison", "description": "Café, pâtisserie and bistro with the Fleur Paradis flower shop.", "address": {"@type": "PostalAddress", "streetAddress": "The Convex, Riverside Lane, Ground Floor", "addressLocality": "Nairobi", "addressCountry": "KE"}, "telephone": "+254710270703", "openingHours": "Mo-Su 08:00-22:00", "servesCuisine": ["French", "Café", "Bistro"], "sameAs": ["https://www.instagram.com/maison_du_cafe.ke", "https://www.tiktok.com/@maison_du_cafe.ke"]}</script><meta name="theme-color" content="#2b4278">
+<link rel="icon" href="logo.png"><meta name="theme-color" content="#2b4278">
 <meta property="og:title" content="Maison · Café Pâtisserie Bistro">
 <meta name="claude:search" content="Website for a café, pâtisserie and bistro with its flower shop Fleur Paradis: a welcome that changes through the day, table and celebration requests, bouquets, candles and diffusers, and how to find the café.">
 <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Parisienne&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -104,14 +101,13 @@ footer{margin-top:30px;font-size:13px;color:var(--mute)}
 .view:not(#home){padding-bottom:64px}
 .btn{min-height:46px}.chips button{min-height:44px}
 .wrap{padding-bottom:36px}
-.skip{position:absolute;left:-999px;top:8px;z-index:30;background:#fff;color:#2b4278;padding:10px 14px;border-radius:8px}.skip:focus{left:8px}
-</style></head><body><a class="skip" href="#home">Skip to content</a>
+</style></head><body>
 
 <button id="door" type="button" hidden><span class="awn"></span><b>MAISON</b><i>Karibu · tap to step inside</i><span class="doors"><span class="leaf l"></span><span class="leaf r"></span></span></button>
 
 <button id="burger" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
 <nav id="drawer" hidden aria-label="Main"><a class="menulink" href="menu.html">Explore the menu</a><a href="#fleurs">Fleur ⚜ Paradis</a><a href="#table">Choose your table</a><a href="#celebrate">Celebrate with us</a><a href="#find">Find us</a><a href="#home">Home</a></nav>
-<main id="home" tabindex="-1" class="view">
+<main id="home" class="view">
 <div id="hero"><img class="bg" data-t="0" src="hm-morning.jpg" alt="Velvet booth, library arches and lilies"><img class="bg" data-t="1" src="hm-noon.jpg" alt="Lilies beneath croissant lamps"><img class="bg" data-t="2" src="hm-golden.jpg" alt="Flowers and chandelier behind brass arches"><img class="bg" data-t="3" src="hm-evening.jpg" alt="Glowing croissant lamps over the pastry counter">
 <div class="over"><img src="logo.png" alt=""><h1>Maison</h1><p class="kick">Café · Pâtisserie · Bistro</p><p id="greet" class="script">Bienvenue</p>
 <a class="btn main menulink" href="menu.html">Explore the menu</a><a class="btn" href="#fleurs">Fleur ⚜ Paradis</a><a class="btn" href="#find">Find us</a><p class="status" id="status"></p></div>
@@ -220,4 +216,4 @@ function csv(t){const rows=[[]];let c='',z=false;for(let i=0;i<t.length;i++){con
   for(const n of names){const i=all.find(x=>x.name===n);if(!i)continue;const r=rows.find(r=>col(r,'id')===i.id);if(r?gone(r):i.soldOut)continue;id('bdish').textContent=(r&&col(r,'name'))||n;break}}catch(e){}})();
 // rainy day
 fetch('https://api.open-meteo.com/v1/forecast?latitude=-1.27&longitude=36.79&current=precipitation').then(r=>r.json()).then(w=>{if(w.current.precipitation>0)id('rain').hidden=false}).catch(()=>{});
-</script><script>if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script></body></html>
+</script></body></html>
