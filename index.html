@@ -1,7 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Maison · Café Pâtisserie Bistro</title>
-<link rel="icon" href="logo.png"><meta name="theme-color" content="#2b4278">
+<link rel="icon" href="logo.png"><meta name="description" content="Maison is a café, pâtisserie and bistro at The Convex, Riverside Lane, Nairobi, with the Fleur Paradis flower shop. Open every day, 8:00 am to 10:00 pm.">
+<meta property="og:type" content="restaurant"><meta property="og:description" content="Café, pâtisserie, bistro and flowers at The Convex, Riverside Lane, Nairobi."><meta property="og:image" content="hm-noon.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-title" content="Maison">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CafeOrCoffeeShop", "name": "Maison", "description": "Café, pâtisserie and bistro with the Fleur Paradis flower shop.", "address": {"@type": "PostalAddress", "streetAddress": "The Convex, Riverside Lane, Ground Floor", "addressLocality": "Nairobi", "addressCountry": "KE"}, "telephone": "+254710270703", "openingHours": "Mo-Su 08:00-22:00", "servesCuisine": ["French", "Café", "Bistro"], "sameAs": ["https://www.instagram.com/maison_du_cafe.ke", "https://www.tiktok.com/@maison_du_cafe.ke"]}</script><meta name="theme-color" content="#2b4278">
 <meta property="og:title" content="Maison · Café Pâtisserie Bistro">
 <meta name="claude:search" content="Website for a café, pâtisserie and bistro with its flower shop Fleur Paradis: a welcome that changes through the day, table and celebration requests, bouquets, candles and diffusers, and how to find the café.">
 <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Parisienne&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -75,67 +78,96 @@ input,select,textarea{display:block;width:100%;margin-top:4px;padding:10px;borde
 footer{margin-top:30px;font-size:13px;color:var(--mute)}
 @media (max-height:640px){.over img{display:none}.over h1{font-size:30px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
-</style></head><body>
+.shop{background:#eef1e6}.shophead{text-align:center;padding:30px 20px 26px;background:linear-gradient(#dfe7d2,#eef1e6)}
+.shophead h1{font-size:46px;margin:6px 0;color:#2f5a45}.shophead .kick{color:#5d7a52;font-size:11px;letter-spacing:.26em;text-transform:uppercase;margin:0}.shophead .lead{margin:6px 0 16px}
+.shop h2.sec{border-block:0;color:#2f5a45;font-size:24px;margin:30px 0 10px}.shop h2.sec::after{content:"";display:block;width:44px;height:2px;background:#c98d93;margin:8px auto 0}
+.bloomgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bcard{background:#fff;border:1px solid #cfd8c0;border-radius:16px;padding:16px 10px;display:flex;flex-direction:column;align-items:center;gap:4px}.bcard b{font:400 19px Cardo,serif;color:#2f5a45}.bcard span:last-child{font-size:12.5px;color:var(--mute)}
+.bcard .sw{width:54px;height:54px;border-radius:50% 50% 50% 8px;border:2px solid #fff;box-shadow:0 0 0 1px #cfd8c0,0 3px 8px #0002;transform:rotate(-20deg);margin-bottom:6px}
+.bcard .ico{font-size:28px;color:#c98d93}.wide2{grid-column:1/3}
+.said{background:#fff;border:1px solid #cfd8c0;border-radius:16px;padding:14px;margin:10px 0}.said h3{font-size:22px;color:#2f5a45}
+.shop .chips button[aria-pressed=true]{background:#2f5a45;border-color:#2f5a45}
+.steps{text-align:left;padding-left:0;list-style:none;counter-reset:s}.steps li{counter-increment:s;background:#fff;border:1px solid #cfd8c0;border-radius:14px;padding:12px 14px 12px 52px;margin:8px 0;position:relative}.steps li::before{content:counter(s);position:absolute;left:14px;top:10px;width:26px;height:26px;border-radius:50%;background:#2f5a45;color:#fff;display:grid;place-items:center;font-size:13px}
+#burger{position:fixed;top:10px;right:12px;z-index:15;width:44px;height:44px;border-radius:12px;border:1px solid #be9b5f;background:#fffaf0ee;display:grid;place-content:center;gap:5px;padding:0;box-shadow:0 2px 10px #0003}
+#burger i{display:block;width:20px;height:2.5px;background:#2b4278;border-radius:2px}
+#drawer{position:fixed;top:60px;right:12px;z-index:15;width:min(260px,calc(100% - 24px));background:#fffaf0;border:1px solid #be9b5f;border-radius:16px;padding:8px;box-shadow:0 10px 30px #0004}
+#drawer a{display:block;padding:13px 14px;border-radius:10px;text-decoration:none;font:400 18px Cardo,serif;color:#2b4278}#drawer a:active,#drawer a:hover{background:#f1dfbd}
+.topbar{padding-right:68px}
+.blist{display:grid;gap:8px}.brow{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #cfd8c0;border-radius:14px;padding:10px 12px;text-align:left}.brow>div{flex:1}.brow b{display:block;font:400 19px Cardo,serif;color:#2f5a45}.brow span{font-size:12.5px;color:var(--mute)}.brow .btn{width:auto;margin:0;padding:9px 18px}
+.view.in{animation:fade .35s ease both}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.tile{border-radius:18px}.tile img{aspect-ratio:4/3}.tile b{margin-top:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.two label{margin:8px 0}
+.sent{font-size:13px;color:#2f5a45;margin:8px 0 0}
+#tabs{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;background:#fffaf0f2;border-top:1px solid #be9b5f;padding-bottom:env(safe-area-inset-bottom,0)}
+#tabs a{flex:1;text-align:center;padding:13px 2px;font-size:12.5px;text-decoration:none;color:#555f78;font-weight:500}
+#tabs a[aria-current]{color:#2b4278;box-shadow:inset 0 3px #2b4278}
+.view:not(#home){padding-bottom:64px}
+.btn{min-height:46px}.chips button{min-height:44px}
+.wrap{padding-bottom:36px}
+.skip{position:absolute;left:-999px;top:8px;z-index:30;background:#fff;color:#2b4278;padding:10px 14px;border-radius:8px}.skip:focus{left:8px}
+</style></head><body><a class="skip" href="#home">Skip to content</a>
 
-<button id="door" type="button" hidden><span class="awn"></span><b>MAISON</b><i>Poussez la porte… tap to step inside</i><span class="doors"><span class="leaf l"></span><span class="leaf r"></span></span></button>
+<button id="door" type="button" hidden><span class="awn"></span><b>MAISON</b><i>Karibu · tap to step inside</i><span class="doors"><span class="leaf l"></span><span class="leaf r"></span></span></button>
 
-<main id="home" class="view">
+<button id="burger" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+<nav id="drawer" hidden aria-label="Main"><a class="menulink" href="menu.html">Explore the menu</a><a href="#fleurs">Fleur ⚜ Paradis</a><a href="#table">Choose your table</a><a href="#celebrate">Celebrate with us</a><a href="#find">Find us</a><a href="#home">Home</a></nav>
+<main id="home" tabindex="-1" class="view">
 <div id="hero"><img class="bg" data-t="0" src="hm-morning.jpg" alt="Velvet booth, library arches and lilies"><img class="bg" data-t="1" src="hm-noon.jpg" alt="Lilies beneath croissant lamps"><img class="bg" data-t="2" src="hm-golden.jpg" alt="Flowers and chandelier behind brass arches"><img class="bg" data-t="3" src="hm-evening.jpg" alt="Glowing croissant lamps over the pastry counter">
 <div class="over"><img src="logo.png" alt=""><h1>Maison</h1><p class="kick">Café · Pâtisserie · Bistro</p><p id="greet" class="script">Bienvenue</p>
-<a class="btn main menulink" href="menu.html">Explore the menu</a><a class="btn" href="#fleurs">Fleur ⚜ Paradis</a><a class="btn" href="#table">Choose your table</a><a class="btn" href="#find">Find us</a><p class="status" id="status"></p></div>
+<a class="btn main menulink" href="menu.html">Explore the menu</a><a class="btn" href="#fleurs">Fleur ⚜ Paradis</a><a class="btn" href="#find">Find us</a><p class="status" id="status"></p></div>
 <div class="ctl"><button type="button" id="see" aria-pressed="false">See the space</button><button type="button" id="next">Change the light</button></div></div>
 <div class="wrap">
 <p class="note" id="rain" hidden>☔ It's a rainy one. A hot chocolate and a corner seat are calling.</p>
-<div class="board"><h2>Aujourd'hui</h2><dl><dt id="bl">Le plat du jour</dt><dd id="bdish">Ask your server</dd><dt>Fresh at Fleur Paradis</dt><dd id="bbloom">Ask our florist</dd><dt>The mood</dt><dd id="bmood"></dd></dl></div>
+<div class="board"><h2>Today</h2><dl><dt id="bl">Today's special</dt><dd id="bdish">Ask your server</dd><dt>Fresh at Fleur ⚜ Paradis</dt><dd id="bbloom">Ask our florist</dd><dt>The mood</dt><dd id="bmood"></dd></dl></div>
 <div class="tiles">
-<a class="tile" href="#celebrate"><img src="fp-stem.jpg" alt="" style="object-position:top"><b>Celebrate with us</b><span>Birthdays, proposals, just because</span></a>
-<a class="tile" href="#fleurs"><img src="fp-blush.jpg" alt=""><b>Say it with flowers</b><span>Pick a feeling</span></a>
+<a class="tile" href="#celebrate"><img src="hm-golden.jpg" alt=""><b>Celebrate with us</b><span>Birthdays, proposals, just because</span></a>
+<a class="tile" href="#fleurs"><img src="tb-window.jpg" alt=""><b>Fleur ⚜ Paradis</b><span>Our flower shop</span></a>
 <a class="tile" href="#table"><img src="tb-library.jpg" alt=""><b>Your favourite corner</b><span>Ask for it by name</span></a>
-<a class="tile menulink" href="menu.html"><img src="tb-counter.jpg" alt=""><b>Stories on a plate</b><span>Tap "Its story" on French classics</span></a></div>
+<a class="tile menulink" href="menu.html"><img src="tb-counter.jpg" alt=""><b>Stories on a plate</b><span>Tap "Its story" on classic dishes</span></a></div>
 <footer>⚜ Maison · The Convex, Riverside Lane · 8:00 am – 10:00 pm</footer></div></main>
 
-<section id="table" class="view" hidden><nav class="topbar"><a href="#home">← Maison</a><a href="#celebrate">Celebrate →</a></nav><div class="wrap">
+<section id="table" class="view" hidden><nav class="topbar"><a href="#home">← Maison</a></nav><div class="wrap">
 <h1 class="title script">Choose your table</h1><p class="lead">Where would you like to linger?</p>
 <div class="pics" id="spots"></div>
-<form class="req" data-kind="table"><label>Date<input type="date" name="date" required></label><label>Time<input type="time" name="time" min="08:00" max="21:30" required></label><label>Guests<input type="number" name="guests" min="1" max="30" value="2" required></label><label>Your name<input name="who" autocomplete="name" required></label>
-<p class="chips"><button type="button" data-add="Flowers from Fleur Paradis waiting at the table" aria-pressed="false">💐 Flowers waiting at your table</button></p>
+<form class="req" data-kind="table"><div class="two"><label>Date<input type="date" name="date" required></label><label>Time<input type="time" name="time" min="08:00" max="21:30" required></label></div><div class="two"><label>Guests<input type="number" name="guests" min="1" max="30" value="2" required></label><label>Your name<input name="who" autocomplete="name" required></label></div>
+<p class="chips"><button type="button" data-add="Flowers from Fleur Paradis waiting at the table" aria-pressed="false">Flowers waiting at your table</button></p>
 <button class="btn main">Send on WhatsApp</button><p class="note">This is a request. Your seat is a preference, and our team will confirm on WhatsApp.</p></form></div></section>
 
-<section id="celebrate" class="view" hidden><nav class="topbar"><a href="#home">← Maison</a><a href="#fleurs">Fleur Paradis →</a></nav><div class="wrap">
-<h1 class="title script">Celebrate with us</h1><p class="lead">Tell us the moment. We'll help you set the scene.</p>
-<div class="pics" id="packs"></div>
-<form class="req" data-kind="celebration"><div class="chips" aria-label="Add a touch"><button type="button" data-add="Bouquet" aria-pressed="false">💐 Bouquet</button><button type="button" data-add="Candles" aria-pressed="false">🕯 Candles</button><button type="button" data-add="Dessert surprise" aria-pressed="false">🍰 Dessert surprise</button><button type="button" data-add="Card with my message" aria-pressed="false">✉ Card</button></div>
-<label>Date<input type="date" name="date" required></label><label>Time<input type="time" name="time" min="08:00" max="21:30" required></label><label>Guests<input type="number" name="guests" min="1" max="60" value="2" required></label><label>Your name<input name="who" autocomplete="name" required></label><label>Anything we should know, or your card message<textarea name="msg" rows="3"></textarea></label>
+<section id="celebrate" class="view" hidden><nav class="topbar"><a href="#home">← Maison</a></nav><div class="wrap">
+<h1 class="title script">Celebrate with us</h1><p class="lead">What are we celebrating?</p>
+<div class="chips" id="packs"></div>
+<form class="req" data-kind="celebration"><p class="note" style="margin:6px 0 0">Add a touch (optional)</p><div class="chips" aria-label="Add a touch"><button type="button" data-add="Bouquet" aria-pressed="false">Bouquet</button><button type="button" data-add="Candles" aria-pressed="false">Candles</button><button type="button" data-add="Dessert surprise" aria-pressed="false">Dessert surprise</button><button type="button" data-add="Card with my message" aria-pressed="false">Card</button></div>
+<div class="two"><label>Date<input type="date" name="date" required></label><label>Time<input type="time" name="time" min="08:00" max="21:30" required></label></div><div class="two"><label>Guests<input type="number" name="guests" min="1" max="60" value="2" required></label><label>Your name<input name="who" autocomplete="name" required></label></div><label>Anything we should know, or your card message<textarea name="msg" rows="3"></textarea></label>
 <button class="btn main">Send on WhatsApp</button><p class="note">Our team will confirm what's possible and the price.</p></form></div></section>
 
-<section id="fleurs" class="view" hidden><nav class="topbar"><a href="#home">← Maison</a><a href="#celebrate">Celebrate →</a></nav><div class="wrap">
-<span class="awn" aria-hidden="true" style="margin-top:8px"></span>
-<h1 class="title script">Fleur ⚜ Paradis</h1><p class="kick">The flower shop at Maison</p><p class="lead">Come for coffee, leave with flowers.</p>
-<img class="hero" src="fp-hero.jpg" alt="Fresh lilies, daisies and chrysanthemums on the Fleur Paradis counter">
-<div class="chips"><button type="button" data-go="f-bouquets">Bouquets</button><button type="button" data-go="f-say">Say it with flowers</button><button type="button" data-go="f-home">Candles &amp; diffusers</button><button type="button" data-go="f-more">Coffee &amp; blooms</button></div>
-<div class="card"><h3>This week's blooms</h3><p id="blooms"></p></div>
-<h2 class="sec" id="f-bouquets">Les Bouquets</h2><p class="note">Tap "Order" and we'll confirm price, availability and pick-up or delivery.</p><div class="pics" id="bouquets"></div>
-<h2 class="sec" id="f-say">Say it with flowers</h2><p class="lead">What would you like to say?</p><div class="chips" id="feel"></div>
-<div id="said" class="card soft" hidden><img class="strip" id="saidimg" alt=""><h3 id="saidname"></h3><p id="saidline"></p><label>Your gift card note<textarea id="giftnote" rows="3" placeholder="Write it from the heart"></textarea></label><label>Who is it for?<input id="giftfor"></label><a class="btn main" id="saidgo" target="_blank" rel="noopener">Order on WhatsApp</a></div>
-<h2 class="sec" id="f-home">Take Paris home</h2>
-<div class="card"><img class="strip" src="fp-candles.jpg" alt="Pillar candles and brass holders on the shop shelf"><h3>Les Bougies · Candles</h3><p>A soft glow for your own dinner table.</p><a class="btn wa" data-msg="I'd like to ask about your candles.">Ask about candles</a></div>
-<div class="card"><img class="strip" src="fp-scented.jpg" alt="Fragranced pillar candles and floral vases"><h3>Scented candles</h3><p>Fragrance that lingers after the flame.</p><a class="btn wa" data-msg="Which scented candles do you have?">Which scents are in?</a></div>
-<div class="card"><img class="strip" src="fp-diffuser.jpg" alt="Reed diffuser on a stack of books" style="max-height:320px;object-fit:cover"><h3>Les Diffuseurs · Diffusers</h3><p>Let a room greet you beautifully.</p><a class="btn wa" data-msg="I'd like to ask about your diffusers.">Ask about diffusers</a></div>
-<h2 class="sec" id="f-more">Flowers meet the menu</h2>
-<div class="card"><h3>Coffee &amp; blooms</h3><p>Order your bouquet, then enjoy a coffee while our florist wraps it.</p><a class="btn menulink" href="menu.html">See the drinks</a></div>
-<div class="card"><h3>Flowers at your table</h3><p>Arrive to a bouquet already waiting.</p><a class="btn" href="#table">Choose your table</a></div>
-<div class="card"><h3>Date &amp; celebration packages</h3><p>Dinner, dessert and flowers, planned as one.</p><a class="btn" href="#celebrate">Plan it</a></div>
-<div class="card"><h3>Flowers &amp; brunch workshops</h3><p>Fancy learning to arrange your own, with brunch? Tell us you're interested.</p><a class="btn wa" data-msg="I'm interested in a flower workshop with brunch.">I'm interested</a></div>
-</div></section>
+<section id="fleurs" class="view" hidden><nav class="topbar"><a href="#home">← Maison</a></nav>
+<div class="shop"><header class="shophead"><p class="kick">The flower shop at Maison</p><h1 class="script">Fleur ⚜ Paradis</h1><p class="lead">Fresh flowers, candles and home fragrance. Come for coffee, leave with flowers.</p><a class="btn main wa" data-msg="Hello Fleur Paradis, I'd like to order flowers.">Order on WhatsApp</a></header>
+<div class="wrap"><h2 class="sec">In bloom</h2><div class="bloomgrid" id="blooms"></div>
+<h2 class="sec">What would you like to say?</h2><div class="chips" id="feel"></div>
+<div id="said" class="said" hidden><h3 id="saidname"></h3><p id="saidline"></p><label>Who is it for?<input id="giftfor"></label><label>Card message (optional)<textarea id="giftnote" rows="3"></textarea></label><a class="btn main" id="saidgo" target="_blank" rel="noopener">Order on WhatsApp</a></div>
+<h2 class="sec">Bouquets</h2><div class="blist" id="bq"></div>
+<h2 class="sec">Take Paris home</h2><div class="bloomgrid"><div class="bcard"><span class="ico">♨</span><b>Candles</b><span>Plain and scented, for your own table</span></div><div class="bcard"><span class="ico">❀</span><b>Diffusers</b><span>A gentle fragrance for any room</span></div><a class="btn wa wide2" data-msg="Hello Fleur Paradis, I'd like to ask about candles and diffusers.">Ask about candles and diffusers</a></div>
+<h2 class="sec">Also in the shop</h2><div class="bloomgrid"><div class="bcard wide2"><span class="ico">✿</span><b>Bouquets</b><span>Hand-tied for any occasion</span></div><div class="bcard"><span class="ico">♨</span><b>Candles</b><span>Plain and scented</span></div><div class="bcard"><span class="ico">❀</span><b>Diffusers</b><span>Fragrance for your home</span></div></div>
+<h2 class="sec">How it works</h2><ol class="steps"><li><b>Choose</b> a feeling or your favourite flowers.</li><li><b>Message us</b> and we confirm what's fresh and the price.</li><li><b>Collect it</b> after your meal, or have it waiting at your table.</li></ol>
+<h2 class="sec">Flowers meet the menu</h2>
+<div class="said"><h3>Coffee &amp; blooms</h3><p>Order your bouquet, then enjoy a coffee while our florist wraps it.</p><a class="btn menulink" href="menu.html">See the drinks</a></div>
+<div class="said"><h3>Flowers at your table</h3><p>Arrive to a bouquet already waiting.</p><a class="btn" href="#table">Choose your table</a></div>
+<div class="said"><h3>Dinner, dessert &amp; flowers</h3><p>Birthdays, anniversaries and proposals, planned as one.</p><a class="btn" href="#celebrate">Celebrate with us</a></div>
+<div class="said"><h3>Flower workshop with brunch</h3><p>Would you like to learn to arrange your own? Tell us you're interested.</p><a class="btn wa" data-msg="I'm interested in a flower workshop with brunch.">I'm interested</a></div></div></div></section>
 
-<section id="find" class="view" hidden><nav class="topbar"><a href="#home">← Maison</a><a href="#table">Choose your table →</a></nav><div class="wrap"><h1 class="title">Where to find us</h1>
+<section id="find" class="view" hidden><nav class="topbar"><a href="#home">← Maison</a></nav><div class="wrap"><h1 class="title">Where to find us</h1>
 <div class="card"><h3>Address</h3><p>The Convex, Riverside Lane<br>Ground Floor</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=The+Convex+Riverside+Lane+Nairobi" target="_blank" rel="noopener">Open in Google Maps</a></div>
 <div class="card"><h3>Opening hours</h3><p>Every day<br>8:00 am – 10:00 pm</p></div>
 <div class="card"><h3>Reservations</h3><a class="btn main" href="https://claude.ai/artifact/2CSBAVuM4FfHtyUs73e72f" target="_blank" rel="noopener">Reserve a table</a></div>
 <div class="card"><h3>Get in touch</h3><a class="btn" href="https://wa.me/254710270703" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="tel:0710270703">Call 0710 270 703</a></div>
 <div class="card"><h3>Follow us</h3><a class="btn" href="https://www.instagram.com/maison_du_cafe.ke" target="_blank" rel="noopener">Instagram</a><a class="btn" href="https://www.tiktok.com/@maison_du_cafe.ke" target="_blank" rel="noopener">TikTok</a></div></div></section>
 
+<nav id="tabs" hidden aria-label="Quick links"><a href="#home">Home</a><a class="menulink" href="menu.html">Menu</a><a href="#fleurs">Flowers</a><a href="#table">Tables</a><a href="#find">Find us</a></nav>
 <script src="config.js"></script>
+<script>
+(function(){const b=document.getElementById('burger'),d=document.getElementById('drawer');const set=o=>{d.hidden=!o;b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')};
+b.onclick=()=>set(d.hidden);d.onclick=e=>{if(e.target.closest('a'))set(false)};addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});addEventListener('hashchange',()=>set(false))})();
+</script>
 <script>
 const id=x=>document.getElementById(x),$=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const WA=m=>'https://wa.me/254710270703?text='+encodeURIComponent('Bonjour Maison! '+m);
@@ -144,9 +176,9 @@ const nairobi=()=>Number(new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Nairo
 const q=new URLSearchParams(location.search).get('hour'),hour=q?Number(q):nairobi();
 const slot=hour<12?0:hour<17?1:hour<19?2:3;
 const MOOD=['Slow mornings, warm pastry','Long lunches, good company','Golden hour, something sparkling','Candlelight and slow-braised comfort'];
-const GREET=['Bonjour','Bon appétit','Santé','Bonsoir'],KEY=['matin','light','apero','dark'];
+const GREET=['Good morning','Good afternoon','Good evening','Good evening'],KEY=['matin','light','apero','dark'];
 let look=slot;const light=n=>{look=n;document.querySelectorAll('#hero .bg').forEach(i=>i.classList.toggle('on',+i.dataset.t===n))};light(slot);
-id('greet').textContent=GREET[slot];id('bmood').textContent=MOOD[slot];if(slot===2)id('bl').textContent='Le verre du moment';
+id('greet').textContent=GREET[slot];id('bmood').textContent=MOOD[slot];if(slot===2)id('bl').textContent='Drink of the moment';
 id('next').onclick=()=>light((look+1)%4);
 id('see').onclick=e=>{const on=id('hero').classList.toggle('clear');e.target.textContent=on?'Back to welcome':'See the space';e.target.setAttribute('aria-pressed',on)};
 function status(){const h=nairobi(),open=h>=8&&h<22,s=id('status');s.className='status'+(open?' on':'');s.textContent='';s.append($('i'),open?'Open now · until 10:00 pm':'Closed · opens 8:00 am')}status();setInterval(status,60000);
@@ -154,7 +186,7 @@ function status(){const h=nairobi(),open=h>=8&&h<22,s=id('status');s.className='
 let seen=false;try{seen=sessionStorage.getItem('maison-door')}catch(e){}
 if(!seen&&!still&&(!location.hash||location.hash==='#home')){const d=id('door');d.hidden=false;d.onclick=()=>{d.classList.add('open');try{sessionStorage.setItem('maison-door',1)}catch(e){}setTimeout(()=>d.hidden=true,850)}}
 // pages
-function route(){const h=location.hash.slice(1),v=['table','celebrate','fleurs','find'].includes(h)?h:'home';document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!==v);scrollTo({top:0,behavior:'instant'})}
+function route(){const h=location.hash.slice(1),v=['table','celebrate','fleurs','find'].includes(h)?h:'home';document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!==v);id('tabs').hidden=v==='home';document.querySelectorAll('#tabs a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v));const s=id(v);s.classList.remove('in');void s.offsetWidth;s.classList.add('in');scrollTo({top:0,behavior:'instant'})}
 addEventListener('hashchange',route);route();
 document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>id(b.dataset.go).scrollIntoView());
 document.querySelectorAll('.wa').forEach(a=>{a.href=WA(a.dataset.msg);a.target='_blank';a.rel='noopener'});
@@ -163,29 +195,29 @@ const choice={table:'No preference',celebration:''};
 function picks(box,kind,items){for(const[name,line,img]of items){const b=$('button','pick'),i=$('img');b.type='button';i.src=img;if(img==='fp-stem.jpg')i.style.objectPosition='top';i.alt='';b.append(i,$('b','',name),$('span','',line));b.setAttribute('aria-pressed','false');
  b.onclick=()=>{const was=b.getAttribute('aria-pressed')==='true';id(box).querySelectorAll('.pick').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed',!was);choice[kind]=was?(kind==='table'?'No preference':''):name};id(box).append(b)}}
 picks('spots','table',[['Velvet booth','Curved and cosy','tb-booth.jpg'],['Library nook','Books and quiet','tb-library.jpg'],['By the glass','Light and flowers','tb-window.jpg'],['Croissant lamps','Near the pastry','tb-counter.jpg']]);
-picks('packs','celebration',[['Joyeux anniversaire','Birthdays','fp-fete.jpg'],['Toujours','Anniversaries','fp-rouge.jpg'],['La demande','Proposals','fp-stem.jpg'],['Juste parce que','Just because','fp-soleil.jpg']]);
+for(const n of ['Birthday','Anniversary','Proposal','Just because']){const b=$('button','',n);b.type='button';b.setAttribute('aria-pressed','false');b.onclick=()=>{const was=b.getAttribute('aria-pressed')==='true';id('packs').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed',!was);choice.celebration=was?'':n};id('packs').append(b)}
 document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true'));
 const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Nairobi'}).format(new Date());
 document.querySelectorAll('form.req').forEach(f=>{f.date.min=today;f.onsubmit=e=>{e.preventDefault();const k=f.dataset.kind,add=[...f.querySelectorAll('[data-add][aria-pressed=true]')].map(b=>b.dataset.add);
  const t=[k==='table'?"I'd like to reserve a table.":"I'd like to celebrate with you.",k==='table'?'Seat preference: '+choice.table:'Occasion: '+(choice.celebration||'To be discussed'),'Date: '+f.date.value,'Time: '+f.time.value,'Guests: '+f.guests.value,'Name: '+f.who.value,add.length?'Please add: '+add.join(', '):'',f.msg&&f.msg.value?'Note: '+f.msg.value:''].filter(Boolean).join('\n');
- const u=WA(t);if(!window.open(u,'_blank','noopener'))location.href=u}});
+ const u=WA(t);const ok=f.querySelector('.sent')||f.appendChild($('p','sent'));ok.textContent='Opening WhatsApp. Please press send there to finish your request.';if(!window.open(u,'_blank','noopener'))location.href=u}});
 // flower shop
-const B=[['Rose Poudrée','Soft pinks','fp-blush.jpg'],['Jardin de Paris','Cream and plum','fp-jardin.jpg'],['Nuage',"A cloud of baby's breath",'fp-nuage.jpg'],['Soleil','Sunny yellows','fp-soleil.jpg'],['La Fête','Bright and joyful','fp-fete.jpg'],['Rouge Velours','Deep red with a lily','fp-rouge.jpg']];
-for(const[name,line,img]of B){const c=$('div','pick'),i=$('img'),a=$('a','btn','Order');i.src=img;i.alt=name+' flowers';a.href=WA("I'd like to order the "+name+' bouquet from Fleur Paradis. Price and availability, please?');a.target='_blank';a.rel='noopener';a.style.width='84%';c.append(i,$('b','',name),$('span','',line),a);id('bouquets').append(c)}
-const FEEL=[['I love you',5,'Deep red says what words fumble.'],['Thank you',3,'Sunshine for someone who showed up.'],['I\'m sorry',2,'Gentle, honest and quiet.'],['Congratulations',4,'Colour for a big moment.'],['Thinking of you',0,'A soft hello from afar.'],['Just because',1,'The best reason of all.']];
-for(const[name,n,line]of FEEL){const b=$('button','',name);b.type='button';b.setAttribute('aria-pressed','false');b.onclick=()=>{id('feel').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const f=B[n];id('said').hidden=false;id('saidimg').src=f[2];id('saidimg').alt=f[0];id('saidname').textContent=f[0];id('saidline').textContent=line;id('said').dataset.f=name+'|'+f[0];gift();id('said').scrollIntoView({block:'nearest'})};id('feel').append(b)}
-function gift(){const[feel,name]=(id('said').dataset.f||'|').split('|'),note=id('giftnote').value.trim(),to=id('giftfor').value.trim();id('saidgo').href=WA('I want to say "'+feel+'" with the '+name+' bouquet from Fleur Paradis.'+(to?'\nFor: '+to:'')+(note?'\nCard note: '+note:''))}
+const FEEL=[['Love','Roses, carnations and lilies say it best.'],['Thank you','Cheerful chrysanthemums and sunny yellows.'],["I'm sorry",'Soft white blooms and baby\'s breath, gentle and honest.'],['Congratulations','Bold lilies and bright mixed bunches.'],['Get well','Fresh daisies and gentle greens.'],['Just because','A mixed bunch. It is the best reason of all.']];
+for(const[name,line]of FEEL){const b=$('button','',name);b.type='button';b.setAttribute('aria-pressed','false');b.onclick=()=>{id('feel').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));id('said').hidden=false;id('saidname').textContent=name;id('saidline').textContent=line;id('said').dataset.f=name+'|'+line;gift();id('said').scrollIntoView({block:'nearest'})};id('feel').append(b)}
+const BQ=[['Soft Pink','Peonies-style pinks, tender and sweet'],['Cream & Plum','Creamy blooms with deep plum accents'],['Cloud',"A fluffy armful of baby's breath"],['Sunshine','Yellow and orange, pure happiness'],['Celebration','Bright mixed colours for big moments'],['Deep Red','Rich red blooms with a white lily']];
+for(const[n,why]of BQ){const r=$('div','brow'),t=$('div'),a=$('a','btn','Order');t.append($('b','',n),$('span','',why));a.href=WA("Hello Fleur Paradis, I'd like to order the "+n+' bouquet. Price and availability, please?');a.target='_blank';a.rel='noopener';r.append(t,a);id('bq').append(r)}
+function gift(){const[feel,line]=(id('said').dataset.f||'|').split('|'),note=id('giftnote').value.trim(),to=id('giftfor').value.trim();id('saidgo').href=WA('I would like flowers to say "'+feel+'" from Fleur Paradis.'+(to?'\nFor: '+to:'')+(note?'\nCard message: '+note:''))}
 id('giftnote').oninput=id('giftfor').oninput=gift;
 // board and blooms: names come from menu.json and, if connected, the Google Sheet (rows with ID bloom-1, bloom-2 ...)
-let blooms=['Lilies','Chrysanthemums','Carnations',"Baby's breath"];
-const showBlooms=()=>{const t=blooms.join(' · ')||'Ask our florist';id('blooms').textContent=t;id('bbloom').textContent=blooms.slice(0,3).join(' · ')||'Ask our florist'};showBlooms();
+// Edit the flowers here (name, colour, what it suits), or in your Google Sheet: rows with ID bloom-1, bloom-2 ... Name, Description
+let blooms=[['Lilies','#f4efe2','Elegant, for big moments'],['Chrysanthemums','#e8b6c8','Full and long-lasting'],['Carnations','#b44a6a','Classic and sweet-scented'],["Baby's breath",'#f7f7f2','Soft and light'],['Statice','#7b5ea7','Purple that dries beautifully'],['Daisies','#f4d35e','Fresh and cheerful']];
+const showBlooms=()=>{id('bbloom').textContent=blooms.slice(0,3).map(b=>b[0]).join(' · ')||'Ask our florist';const box=id('blooms');box.textContent='';for(const[n,c,why]of blooms){const d=$('div','bcard'),s=$('span','sw');s.style.background=c;s.setAttribute('aria-hidden','true');d.append(s,$('b','',n),$('span','',why));box.append(d)}};showBlooms();
 function csv(t){const rows=[[]];let c='',z=false;for(let i=0;i<t.length;i++){const x=t[i];if(z){if(x==='"'){if(t[i+1]==='"'){c+='"';i++}else z=false}else c+=x}else if(x==='"')z=true;else if(x===','){rows.at(-1).push(c);c=''}else if(x==='\n'){rows.at(-1).push(c);c='';rows.push([])}else if(x!=='\r')c+=x}rows.at(-1).push(c);return rows}
 (async()=>{let rows=[];try{if(window.SHEET_CSV){const r=await fetch(window.SHEET_CSV,{cache:'no-store'});if(r.ok)rows=csv(await r.text())}}catch(e){}
  const H=(rows[0]||[]).map(x=>x.trim().toLowerCase()),col=(r,n)=>(r[H.indexOf(n)]||'').trim(),gone=r=>['yes','y','true','1'].includes(col(r,'sold out').toLowerCase());
- const fresh=rows.slice(1).filter(r=>/^bloom-/i.test(col(r,'id')));if(fresh.length){blooms=fresh.filter(r=>!gone(r)&&col(r,'name')).map(r=>col(r,'name'));showBlooms()}
- try{const d=await(await fetch('menu.json',{cache:'no-cache'})).json(),names=(d.specials||{})[KEY[slot]]||[];
-  const all=d.menus.flatMap(m=>m.sections.flatMap(s=>s.items));
+ const fresh=rows.slice(1).filter(r=>/^bloom-/i.test(col(r,'id')));if(fresh.length){const known=Object.fromEntries(blooms.map(b=>[b[0].toLowerCase(),b[1]]));blooms=fresh.filter(r=>col(r,'name')&&!['yes','y','true','1'].includes(col(r,'sold out').toLowerCase())).map(r=>[col(r,'name'),known[col(r,'name').toLowerCase()]||'#d8c9b0',col(r,'description')]);showBlooms()}
+ try{const d=await(await fetch('menu.json',{cache:'no-cache'})).json(),names=(d.specials||{})[KEY[slot]]||[],all=d.menus.flatMap(m=>m.sections.flatMap(s=>s.items));
   for(const n of names){const i=all.find(x=>x.name===n);if(!i)continue;const r=rows.find(r=>col(r,'id')===i.id);if(r?gone(r):i.soldOut)continue;id('bdish').textContent=(r&&col(r,'name'))||n;break}}catch(e){}})();
 // rainy day
 fetch('https://api.open-meteo.com/v1/forecast?latitude=-1.27&longitude=36.79&current=precipitation').then(r=>r.json()).then(w=>{if(w.current.precipitation>0)id('rain').hidden=false}).catch(()=>{});
-</script></body></html>
+</script><script>if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script></body></html>

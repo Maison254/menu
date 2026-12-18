@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Maison menu</title>
-<link rel="icon" href="logo.png"><meta name="theme-color" content="#2b4278">
+<link rel="icon" href="logo.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#2b4278">
 <meta name="claude:search" content="Digital café and bistro menu with breakfast, lunch and dinner, and drinks. Guests jump between sections, filter by diet or allergen, save a list to show the waiter, and switch to an evening theme.">
 <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Parisienne&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -114,7 +114,7 @@ section>h2{border-block:3px double var(--stripe);padding:6px 0}
 .pair button{font:12px "DM Sans",sans-serif;padding:2px 9px;margin-left:6px}
 .tell{margin:8px 8px 0 0;font:italic 14px Cardo,serif;padding:4px 12px;border-style:dashed}.tale{font:18px/1.6 Cardo,serif}.stem{display:block;margin:10px 0 4px;font-size:13px}
 </style></head><body>
-<div id="top"><div class="row"><img src="logo.png" alt="Maison"><nav id="nav" aria-label="Menus"></nav><button id="fbtn" type="button" aria-expanded="false">Filter</button></div>
+<div id="top"><div class="row"><a href="index.html" aria-label="Maison home" style="display:flex"><img src="logo.png" alt="Maison"></a><nav id="nav" aria-label="Menus"></nav><button id="fbtn" type="button" aria-expanded="false">Filter</button></div>
 <div class="row sub"><div id="jump"></div><button id="mode" type="button" aria-label="Change colour theme">◐</button></div></div>
 <div class="awning" aria-hidden="true"></div>
 <main class="wrap">
@@ -124,7 +124,7 @@ section>h2{border-block:3px double var(--stripe);padding:6px 0}
 <div id="plat"></div>
 <button id="surprise" type="button">⚜ Surprise me</button>
 <div id="main"><p>Loading the menu…</p></div>
-<footer>⚜ Maison Signature · V vegetarian · VG vegan<br>Allergen notes are a guide. Please tell your server about any allergy before ordering.<br><a href="index.html#find" style="color:inherit">Find us</a></footer></main>
+<footer>⚜ Maison Signature · V vegetarian · VG vegan<br>Allergen notes are a guide. Please tell your server about any allergy before ordering.<br><a href="index.html" style="color:inherit">Maison home</a> · <a href="index.html#fleurs" style="color:inherit">Fleur ⚜ Paradis</a> · <a href="index.html#find" style="color:inherit">Find us</a></footer></main>
 <div class="stripes" aria-hidden="true"></div>
 <div id="toast" role="status" hidden></div>
 <button id="listbar" type="button" hidden></button>
@@ -141,13 +141,13 @@ let DATA,current,list=load('maison-list',{}),all={},meta={};
 const only=new Set(),avoid=new Set();
 const TESTS={'Vegetarian':i=>i.diet==='V'||i.diet==='VG','Vegan':i=>i.diet==='VG','Maison Signatures':i=>i.favourite,"Chef's picks":i=>i.chef};
 const passes=i=>[...only].every(k=>TESTS[k](i))&&(!avoid.size||(!i.unchecked&&![...i.allergens,...(i.mayContain||[])].some(a=>avoid.has(a))));
-const THEMES=[['matin','Le Matin'],['light','Le Déjeuner'],['apero',"L'Apéro"],['dark','Le Soir']];
+const THEMES=[['matin','Morning'],['light','Lunch'],['apero','Golden hour'],['dark','Dinner']];
 // Times of day (Nairobi). Change "from" to move when a look starts.
 const DAY=[
- {from:0,theme:'matin',menu:'breakfast',greet:'Bonjour',when:'Le Matin · Breakfast'},
- {from:12,theme:'light',menu:'lunch',greet:'Bon appétit',when:'Le Déjeuner · Lunch'},
- {from:17,theme:'apero',menu:'drinks',greet:'Santé',when:"L'Apéro · Golden hour"},
- {from:19,theme:'dark',menu:'lunch',greet:'Bonsoir',when:'Le Soir · Dinner'}];
+ {from:0,theme:'matin',menu:'breakfast',greet:'Good morning',when:'Breakfast'},
+ {from:12,theme:'light',menu:'lunch',greet:'Good afternoon',when:'Lunch'},
+ {from:17,theme:'apero',menu:'drinks',greet:'Good evening',when:'Golden hour'},
+ {from:19,theme:'dark',menu:'lunch',greet:'Good evening',when:'Dinner'}];
 const hour=(()=>{const q=new URLSearchParams(location.search).get('hour');if(q!==null&&q!=='')return Number(q);try{return Number(new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Nairobi',hour:'2-digit',hourCycle:'h23'}).format(new Date()))}catch(e){return new Date().getHours()}})();
 const NOW=[...DAY].reverse().find(d=>hour>=d.from)||DAY[0];
 function theme(t){if(!THEMES.some(x=>x[0]===t))t=NOW.theme;document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=getComputedStyle(document.documentElement).getPropertyValue('--fill').trim()}
@@ -192,7 +192,7 @@ let wantStem=load('maison-stem',false);const nudged=new Set();let timer;
 function nudge(){const g=ideas()[0];if(!g||nudged.has(g[0]))return;nudged.add(g[0]);const k=g[1][0],n=id('nudge');n.textContent='';
  n.append($('span','','Lovely with it: '+all[k].name),btn('','Add',()=>{change(k,1);n.hidden=true}),btn('','✕',()=>n.hidden=true));n.lastChild.setAttribute('aria-label','No thanks');n.hidden=false;clearTimeout(timer);timer=setTimeout(()=>n.hidden=true,7000)}
 id('listbar').onclick=showList;
-function story(i){const box=id('box');box.textContent='';if(i.photo){const g=$('img');g.src=i.photo;g.alt=i.name;box.append(g)}box.append($('span','sub-fr','Il était une fois…'),$('h2','',i.name),$('p','tale',i.story),btn('','Close',close));open()}
+function story(i){const box=id('box');box.textContent='';if(i.photo){const g=$('img');g.src=i.photo;g.alt=i.name;box.append(g)}box.append($('span','sub-fr','The story'),$('h2','',i.name),$('p','tale',i.story),btn('','Close',close));open()}
 function detail(i){const box=id('box');box.textContent='';const g=$('img');g.src=i.photo;g.alt=i.name;box.append(g,$('h2','',i.name));if(i.desc)box.append($('p','note',i.desc));box.append(btn('','Close',close));open()}
 function card(i,k,compact){
  const S=DATA.settings,big=S.largeCards&&!compact&&i.photo&&(i.favourite||(S.chefPicks&&i.chef)),a=$('article',(big?'big ':'')+(i.soldOut?'out':'')),t=$('div','t'),h=$('div','h');
@@ -217,18 +217,18 @@ const usable=k=>k&&all[k]&&!all[k].soldOut&&passes(all[k]);
 function addBtn(k,label){const b=btn('add',label,()=>{change(k,1);b.textContent='✓ Added';setTimeout(()=>b.textContent=label,900)});b.setAttribute('aria-label','Add '+all[k].name+' to my list');return b}
 function special(){const box=id('plat');box.textContent='';const names=(DATA.specials||{})[NOW.theme]||[],k=names.map(keyOf).find(usable);
  if(!k||current!==NOW.menu)return;const i=all[k],c=$('article','plat'),g=$('img'),t=$('div'),f=$('div','foot');g.src=i.photo||'logo.png';g.alt='';
- t.append($('p','script',NOW.theme==='apero'?'Le verre du moment':'Le plat du jour'),$('h3','',i.name));if(i.desc)t.append($('p','d',i.desc));
+ t.append($('p','script',NOW.theme==='apero'?'Drink of the moment':"Today's special"),$('h3','',i.name));if(i.desc)t.append($('p','d',i.desc));
  if(i.allergens.length)t.append($('div','m','Contains '+i.allergens.join(', ')));f.append($('span','pr',i.price),addBtn(k,'+ My list'));t.append(f);c.append(g,t);box.append(c)}
 function surprise(){const pool=Object.keys(all).filter(k=>meta[k][0]===current&&usable(k)&&!['On the Side','Water'].includes(meta[k][1]));
  const box=id('box');box.textContent='';if(!pool.length){box.append($('h2','','Nothing to suggest'),$('p','note','Try removing a filter.'),btn('','Close',close));open();return}
  const k=pool[Math.floor(Math.random()*pool.length)],i=all[k];if(i.photo){const g=$('img');g.src=i.photo;g.alt=i.name;box.append(g)}
- box.append($('span','sub-fr','Et voilà'),$('h2','',i.name));if(i.desc)box.append($('p','note',i.desc));
+ box.append($('span','sub-fr','How about'),$('h2','',i.name));if(i.desc)box.append($('p','note',i.desc));
  box.append($('p','note',i.price+(i.allergens.length?' · Contains '+i.allergens.join(', '):'')));const r=$('p');r.style.textAlign='center';r.append(addBtn(k,'+ My list'),' ',btn('','Another',surprise),' ',btn('','Close',close));box.append(r);open()}
 function show(mid){
  const m=DATA.menus.find(x=>x.id===mid)||DATA.menus[0],main=id('main'),jump=id('jump');main.textContent='';jump.textContent='';current=m.id;
  document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===m.id));
  const n=only.size+avoid.size;id('fbtn').textContent=n?'Filter ('+n+')':'Filter';id('warn').hidden=!avoid.size;
- special();main.append($('span','sub-fr',FR[m.id]||''));
+ special();
  m.sections.forEach((s,x)=>{
   const items=s.items.filter(passes);if(!items.length)return;
   const sec=$('section');sec.id='s'+x;sec.append($('h2','',s.title));if(s.note)sec.append($('p','note',s.note));
@@ -283,4 +283,4 @@ getMenu().then(d=>{
  const fit=()=>document.documentElement.style.setProperty('--top',id('top').offsetHeight+'px');fit();addEventListener('resize',fit);
  route();bar();addEventListener('hashchange',route);
 }).catch(()=>{id('main').textContent='The menu did not load. Please refresh, or ask your server for a printed menu.'});
-</script></body></html>
+</script><script>if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script></body></html>
